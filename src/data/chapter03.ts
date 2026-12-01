@@ -64,7 +64,80 @@ export const chapter03Data: Chapter = {
           breakdown: { verb: 'Could show', subject: 'you', indirectObject: 'me', directObject: 'the fastest way to the central railway station', modifier: 'please' },
           tips: '부탁할 때는 Can you보다 Could you가 훨씬 정중해요!'
         }
-      ],
+,
+        {
+          id: 'u11-s3',
+          unitId: 'unit-11',
+          sentence: 'She can speak three languages fluently.',
+          korean: '그녀는 3개 국어를 유창하게 말할 수 있다.',
+          explanation: 'can = 능력 (~할 수 있다)',
+          breakdown: { subject: 'She', verb: 'can speak', object: 'three languages', modifier: 'fluently' }
+        },
+        {
+          id: 'u11-s4',
+          unitId: 'unit-11',
+          sentence: 'Can I ask you a question?',
+          korean: '질문 하나 해도 될까요?',
+          explanation: 'Can I ~? =丁寧한 요청',
+          breakdown: { subject: 'I', verb: 'Can ask', modifier: 'you a question' }
+        },
+        {
+          id: 'u11-s5',
+          unitId: 'unit-11',
+          sentence: 'I could swim when I was young.',
+          korean: '어렸을 때 수영할 수 있었어.',
+          explanation: 'could = 과거의 능력',
+          breakdown: { subject: 'I', verb: 'could swim', modifier: 'when I was young' }
+        },
+        {
+          id: 'u11-s6',
+          unitId: 'unit-11',
+          sentence: 'Could you open the window, please?',
+          korean: '창문 좀 열어 주시겠어요?',
+          explanation: 'Could you ~? = 공손한 부탁',
+          breakdown: { subject: 'you', verb: 'Could open', object: 'the window', modifier: 'please' }
+        },
+        {
+          id: 'u11-s7',
+          unitId: 'unit-11',
+          sentence: 'You can\'t park here.',
+          korean: '여기에 주차하면 안 돼.',
+          explanation: 'can\'t = 금지/불가능',
+          breakdown: { subject: 'You', verb: 'can\'t park', modifier: 'here' }
+        },
+        {
+          id: 'u11-s8',
+          unitId: 'unit-11',
+          sentence: 'We can watch a movie tonight.',
+          korean: '오늘 밤에 영화 볼 수 있어.',
+          explanation: 'can = 허가 (~해도 좋다)',
+          breakdown: { subject: 'We', verb: 'can watch', object: 'a movie', modifier: 'tonight' }
+        },
+        {
+          id: 'u11-s9',
+          unitId: 'unit-11',
+          sentence: 'He can\'t come to the party tomorrow.',
+          korean: '그는 내일 파티에 못 와.',
+          explanation: 'can\'t = 불가능',
+          breakdown: { subject: 'He', verb: 'can\'t come', object: 'to the party', modifier: 'tomorrow' }
+        },
+        {
+          id: 'u11-s10',
+          unitId: 'unit-11',
+          sentence: 'Can you play the piano?',
+          korean: '피아노 칠 수 있어?',
+          explanation: 'Can you ~? = 능력 묻기',
+          breakdown: { subject: 'you', verb: 'Can play', object: 'the piano' }
+        },
+        {
+          id: 'u11-s11',
+          unitId: 'unit-11',
+          sentence: 'I couldn\'t sleep last night.',
+          korean: '어젯밤에 잠을 못 잤어.',
+          explanation: 'couldn\'t = 과거의 불가능',
+          breakdown: { subject: 'I', verb: 'couldn\'t sleep', modifier: 'last night' }
+        }
+            ],
       quizzes: [
         {
           id: 'q-ch03-01',
@@ -75,7 +148,35 @@ export const chapter03Data: Chapter = {
           answer: 'can',
           explanation: '10살 때(when she was ten)라는 과거의 능력이므로 현재형 can은 쓸 수 없습니다.'
         }
-      ]
+,
+        {
+          id: 'u11-q2',
+          unitId: 'unit-11',
+          type: 'fill-in',
+          question: '"_____ you swim?" (can 사용)',
+          options: ['Can', 'Could', 'Will', 'Do'],
+          answer: 'Can',
+          explanation: '현재 능력은 Can으로 묻습니다.'
+        },
+        {
+          id: 'u11-q3',
+          unitId: 'unit-11',
+          type: 'multiple-choice',
+          question: '공손한 요청 표현은?',
+          options: ['Can you help me?', 'Could you help me?', 'You help me.', 'Help me now.'],
+          answer: 'Could you help me?',
+          explanation: 'Could가 Can보다 더 공손합니다.'
+        },
+        {
+          id: 'u11-q4',
+          unitId: 'unit-11',
+          type: 'fill-in',
+          question: '"When I was a child, I _____ (can) run fast."',
+          options: ['could', 'can', 'will', 'do'],
+          answer: 'could',
+          explanation: '과거의 능력이므로 could를 사용합니다.'
+        }
+            ]
     },
     {
       id: 'unit-12',
@@ -115,7 +216,88 @@ export const chapter03Data: Chapter = {
           breakdown: { subject: 'The unexpected weather forecast', verb: 'says', object: 'it may snow heavily in the mountains tonight' },
           tips: '~일지도 몰라 = may / might!'
         }
-      ],
+,
+        {
+          id: 'u12-s2',
+          unitId: 'unit-12',
+          sentence: 'It may rain this afternoon.',
+          korean: '오후에 비가 올지도 몰라.',
+          explanation: 'may = 50% 가능성',
+          breakdown: { subject: 'It', verb: 'may rain', modifier: 'this afternoon' }
+        },
+        {
+          id: 'u12-s3',
+          unitId: 'unit-12',
+          sentence: 'May I come in?',
+          korean: '들어가도 될까요?',
+          explanation: 'May I ~? = 정중한 허가 요청',
+          breakdown: { subject: 'I', verb: 'May come', modifier: 'in' }
+        },
+        {
+          id: 'u12-s4',
+          unitId: 'unit-12',
+          sentence: 'He might be at home now.',
+          korean: '그는 지금 집에 있을지도 몰라.',
+          explanation: 'might = may보다 약한 추측',
+          breakdown: { subject: 'He', verb: 'might be', modifier: 'at home now' }
+        },
+        {
+          id: 'u12-s5',
+          unitId: 'unit-12',
+          sentence: 'You may use my phone.',
+          korean: '내 핸드폰 써도 돼.',
+          explanation: 'may = 허가 (공식적)',
+          breakdown: { subject: 'You', verb: 'may use', object: 'my phone' }
+        },
+        {
+          id: 'u12-s6',
+          unitId: 'unit-12',
+          sentence: 'She may not like spicy food.',
+          korean: '그녀는 매운 음식을 안 좋아할지도 몰라.',
+          explanation: 'may not = ~가 아닐지도 모른다',
+          breakdown: { subject: 'She', verb: 'may not like', object: 'spicy food' }
+        },
+        {
+          id: 'u12-s7',
+          unitId: 'unit-12',
+          sentence: 'They might arrive late.',
+          korean: '그들이 늦게 도착할지도 몰라.',
+          explanation: 'might = 불확실한 추측',
+          breakdown: { subject: 'They', verb: 'might arrive', modifier: 'late' }
+        },
+        {
+          id: 'u12-s8',
+          unitId: 'unit-12',
+          sentence: 'May I ask your name?',
+          korean: '성함을 여쭤봐도 될까요?',
+          explanation: 'May I ~? =丁寧한 요청',
+          breakdown: { subject: 'I', verb: 'May ask', object: 'your name' }
+        },
+        {
+          id: 'u12-s9',
+          unitId: 'unit-12',
+          sentence: 'It might snow tomorrow.',
+          korean: '내일 눈이 올지도 몰라.',
+          explanation: 'might = may와 유사하나 더 약함',
+          breakdown: { subject: 'It', verb: 'might snow', modifier: 'tomorrow' }
+        },
+        {
+          id: 'u12-s10',
+          unitId: 'unit-12',
+          sentence: 'You may leave early today.',
+          korean: '오늘 일찍 가도 돼요.',
+          explanation: 'may = 허가',
+          breakdown: { subject: 'You', verb: 'may leave', modifier: 'early today' }
+        },
+        {
+          id: 'u12-s11',
+          unitId: 'unit-12',
+          sentence: 'He may have forgotten the meeting.',
+          korean: '그가 회의를 잊어버렸을지도 몰라.',
+          explanation: 'may have p.p. = 과거 추측',
+          breakdown: { subject: 'He', verb: 'may have forgotten', object: 'the meeting' }
+        }
+            ],
       quizzes: [
         {
           id: 'q-ch03-02',
@@ -126,7 +308,35 @@ export const chapter03Data: Chapter = {
           answer: 'may',
           explanation: '나중에 비가 올 수도 있으니 우산을 챙기라는 조심스러운 추측이므로 may가 가장 자연스럽습니다.'
         }
-      ]
+,
+        {
+          id: 'u12-q2',
+          unitId: 'unit-12',
+          type: 'multiple-choice',
+          question: '정중한 허가 요청은?',
+          options: ['May I sit here?', 'Can I sit here?', 'I sit here.', 'Sit here.'],
+          answer: 'May I sit here?',
+          explanation: 'May I ~?가 가장 정중합니다.'
+        },
+        {
+          id: 'u12-q3',
+          unitId: 'unit-12',
+          type: 'fill-in',
+          question: '"It _____ rain later." (50% 가능성)',
+          options: ['may', 'will', 'must', 'can'],
+          answer: 'may',
+          explanation: '50% 정도의 가능성은 may로 표현합니다.'
+        },
+        {
+          id: 'u12-q4',
+          unitId: 'unit-12',
+          type: 'multiple-choice',
+          question: '과거 추측 표현은?',
+          options: ['He may have been sick.', 'He may be sick.', 'He will be sick.', 'He was sick.'],
+          answer: 'He may have been sick.',
+          explanation: 'may have p.p. = 과거에 ~였을지도 모른다'
+        }
+            ]
     },
     {
       id: 'unit-13',
@@ -179,7 +389,80 @@ export const chapter03Data: Chapter = {
           breakdown: { subject: 'he', verb: 'must be', complement: 'extremely thrilled' },
           tips: '~임에 틀림없다 = must be!'
         }
-      ],
+,
+        {
+          id: 'u13-s3',
+          unitId: 'unit-13',
+          sentence: 'You must stop smoking.',
+          korean: '담배 끊으셔야 해요.',
+          explanation: 'must = 강한 의무',
+          breakdown: { subject: 'You', verb: 'must stop', object: 'smoking' }
+        },
+        {
+          id: 'u13-s4',
+          unitId: 'unit-13',
+          sentence: 'I have to finish this report by Friday.',
+          korean: '금요일까지 이 보고서를 끝내야 해.',
+          explanation: 'have to = 외부적 의무',
+          breakdown: { subject: 'I', verb: 'have to finish', object: 'this report', modifier: 'by Friday' }
+        },
+        {
+          id: 'u13-s5',
+          unitId: 'unit-13',
+          sentence: 'Students must wear uniforms.',
+          korean: '학생들은 교복을 입어야 한다.',
+          explanation: 'must = 규칙/규정',
+          breakdown: { subject: 'Students', verb: 'must wear', object: 'uniforms' }
+        },
+        {
+          id: 'u13-s6',
+          unitId: 'unit-13',
+          sentence: 'She has to catch the last train.',
+          korean: '그녀는 막차를 타야 해.',
+          explanation: 'have to = 피할 수 없는 상황',
+          breakdown: { subject: 'She', verb: 'has to catch', object: 'the last train' }
+        },
+        {
+          id: 'u13-s7',
+          unitId: 'unit-13',
+          sentence: 'You mustn\'t run in the hallway.',
+          korean: '복도에서 뛰면 안 돼.',
+          explanation: 'mustn\'t = 강한 금지',
+          breakdown: { subject: 'You', verb: 'mustn\'t run', modifier: 'in the hallway' }
+        },
+        {
+          id: 'u13-s8',
+          unitId: 'unit-13',
+          sentence: 'I had to work late yesterday.',
+          korean: '어제 야근해야 했어.',
+          explanation: 'had to = 과거의 have to',
+          breakdown: { subject: 'I', verb: 'had to work', modifier: 'late yesterday' }
+        },
+        {
+          id: 'u13-s9',
+          unitId: 'unit-13',
+          sentence: 'He must be tired after the trip.',
+          korean: '여행 후라 피곤함에 틀림없어.',
+          explanation: 'must = 99% 확신 (긍정 추측)',
+          breakdown: { subject: 'He', verb: 'must be', object: 'tired', modifier: 'after the trip' }
+        },
+        {
+          id: 'u13-s10',
+          unitId: 'unit-13',
+          sentence: 'You don\'t have to come early.',
+          korean: '일찍 올 필요 없어.',
+          explanation: 'don\'t have to = 불필요',
+          breakdown: { subject: 'You', verb: 'don\'t have to come', modifier: 'early' }
+        },
+        {
+          id: 'u13-s11',
+          unitId: 'unit-13',
+          sentence: 'We mustn\'t forget the tickets.',
+          korean: '표 잊으면 안 돼!',
+          explanation: 'mustn\'t = 강한 금지',
+          breakdown: { subject: 'We', verb: 'mustn\'t forget', object: 'the tickets' }
+        }
+            ],
       quizzes: [
         {
           id: 'q-ch03-03',
@@ -190,7 +473,35 @@ export const chapter03Data: Chapter = {
           answer: 'cannot',
           explanation: '\'~일 리가 없다\'는 강한 부정적 추측은 cannot be를 씁니다.'
         }
-      ]
+,
+        {
+          id: 'u13-q2',
+          unitId: 'unit-13',
+          type: 'fill-in',
+          question: '"You _____ (must) wear a seatbelt."',
+          options: ['must', 'have to', 'can', 'may'],
+          answer: 'must',
+          explanation: '강한 규칙/의무는 must를 사용합니다.'
+        },
+        {
+          id: 'u13-q3',
+          unitId: 'unit-13',
+          type: 'multiple-choice',
+          question: '"필요 없다"는 표현은?',
+          options: ['mustn\'t', 'don\'t have to', 'must', 'have to'],
+          answer: 'don\'t have to',
+          explanation: 'don\'t have to = 할 필요 없다 (불필요)'
+        },
+        {
+          id: 'u13-q4',
+          unitId: 'unit-13',
+          type: 'multiple-choice',
+          question: '강한 금지는?',
+          options: ['must', 'mustn\'t', 'may not', 'can'],
+          answer: 'mustn\'t',
+          explanation: 'mustn\'t = ~해서는 안 된다 (강한 금지)'
+        }
+            ]
     },
     {
       id: 'unit-14',
@@ -232,7 +543,80 @@ export const chapter03Data: Chapter = {
           breakdown: { subject: 'You', verb: 'had better take', object: 'your winter raincoat', modifier: 'or you will get completely soaked in the storm' },
           tips: '안 하면 위험이 따르는 충고는 had better!'
         }
-      ],
+,
+        {
+          id: 'u14-s3',
+          unitId: 'unit-14',
+          sentence: 'You should eat more vegetables.',
+          korean: '채소를 더 많이 먹는 게 좋아.',
+          explanation: 'should = 권고 (도덕적 조언)',
+          breakdown: { subject: 'You', verb: 'should eat', object: 'more vegetables' }
+        },
+        {
+          id: 'u14-s4',
+          unitId: 'unit-14',
+          sentence: 'I had better go now.',
+          korean: '나 이제 가는 게 좋겠어.',
+          explanation: 'had better = 경고성 권고',
+          breakdown: { subject: 'I', verb: 'had better go', modifier: 'now' }
+        },
+        {
+          id: 'u14-s5',
+          unitId: 'unit-14',
+          sentence: 'You should apologize to her.',
+          korean: '그녀에게 사과해야 해.',
+          explanation: 'should = 충고',
+          breakdown: { subject: 'You', verb: 'should apologize', object: 'to her' }
+        },
+        {
+          id: 'u14-s6',
+          unitId: 'unit-14',
+          sentence: 'You had better not tell him.',
+          korean: '그에게 말하지 않는 게 좋을 거야.',
+          explanation: 'had better not = 경고',
+          breakdown: { subject: 'You', verb: 'had better not tell', object: 'him' }
+        },
+        {
+          id: 'u14-s7',
+          unitId: 'unit-14',
+          sentence: 'We should leave early to avoid traffic.',
+          korean: '차 막히지 않게 일찍 가야 해.',
+          explanation: 'should = 실용적 조언',
+          breakdown: { subject: 'We', verb: 'should leave', modifier: 'early to avoid traffic' }
+        },
+        {
+          id: 'u14-s8',
+          unitId: 'unit-14',
+          sentence: 'He should study harder for the exam.',
+          korean: '시험 대비로 더 열심히 공부해야 해.',
+          explanation: 'should = 충고',
+          breakdown: { subject: 'He', verb: 'should study', modifier: 'harder for the exam' }
+        },
+        {
+          id: 'u14-s9',
+          unitId: 'unit-14',
+          sentence: 'You had better take an umbrella.',
+          korean: '우산 가져가는 게 좋겠어.',
+          explanation: 'had better = 날씨/위험 경고',
+          breakdown: { subject: 'You', verb: 'had better take', object: 'an umbrella' }
+        },
+        {
+          id: 'u14-s10',
+          unitId: 'unit-14',
+          sentence: 'She shouldn\'t eat too much sugar.',
+          korean: '설탕을 너무 많이 먹으면 안 돼.',
+          explanation: 'shouldn\'t = 충고의 부정',
+          breakdown: { subject: 'She', verb: 'shouldn\'t eat', object: 'too much sugar' }
+        },
+        {
+          id: 'u14-s11',
+          unitId: 'unit-14',
+          sentence: 'They should arrive soon.',
+          korean: '곧 도착할 거야.',
+          explanation: 'should = 90% 확신 (예상)',
+          breakdown: { subject: 'They', verb: 'should arrive', modifier: 'soon' }
+        }
+            ],
       quizzes: [
         {
           id: 'q-ch03-04',
@@ -248,7 +632,35 @@ export const chapter03Data: Chapter = {
           answer: 'You had better not touch that hot kettle.',
           explanation: 'had better의 부정형은 하나의 덩어리 뒤에 not을 붙인 [had better not + 동사원형]입니다.'
         }
-      ]
+,
+        {
+          id: 'u14-q2',
+          unitId: 'unit-14',
+          type: 'fill-in',
+          question: '"You _____ (had better) study for the test."',
+          options: ['had better', 'should', 'must', 'can'],
+          answer: 'had better',
+          explanation: 'had better는 경고성 권고에 사용합니다.'
+        },
+        {
+          id: 'u14-q3',
+          unitId: 'unit-14',
+          type: 'multiple-choice',
+          question: 'should vs had better 차이?',
+          options: ['should=도덕적 조언, had better=경고', '둘 다 동일', 'had better가 더 약함', 'should만 부정 가능'],
+          answer: 'should=도덕적 조언, had better=경고',
+          explanation: 'should는 조언, had better는 경고(안 하면 문제 생김)'
+        },
+        {
+          id: 'u14-q4',
+          unitId: 'unit-14',
+          type: 'fill-in',
+          question: '"You _____ not be late." (should 사용)',
+          options: ['shouldn\'t', 'must', 'can', 'may'],
+          answer: 'shouldn\'t',
+          explanation: 'shouldn\'t = ~하지 않는 게 좋다'
+        }
+            ]
     },
     {
       id: 'unit-15',
@@ -291,7 +703,80 @@ export const chapter03Data: Chapter = {
           breakdown: { subject: 'it', verb: 'must have rained', modifier: 'heavily, overnight' },
           tips: '과거에 ~했음에 틀림없다 = must have p.p.!'
         }
-      ],
+,
+        {
+          id: 'u15-s3',
+          unitId: 'unit-15',
+          sentence: 'You should have studied harder.',
+          korean: '더 열심히 공부했어야 했는데.',
+          explanation: 'should have p.p. =過去 후회/유감',
+          breakdown: { subject: 'You', verb: 'should have studied', modifier: 'harder' }
+        },
+        {
+          id: 'u15-s4',
+          unitId: 'unit-15',
+          sentence: 'He must have been very tired.',
+          korean: '정말 피곤했음에 틀림없어.',
+          explanation: 'must have p.p. = 과거 확신',
+          breakdown: { subject: 'He', verb: 'must have been', object: 'very tired' }
+        },
+        {
+          id: 'u15-s5',
+          unitId: 'unit-15',
+          sentence: 'She may have left already.',
+          korean: '그녀는 이미 떠났을지도 몰라.',
+          explanation: 'may have p.p. = 과거 추측',
+          breakdown: { subject: 'She', verb: 'may have left', modifier: 'already' }
+        },
+        {
+          id: 'u15-s6',
+          unitId: 'unit-15',
+          sentence: 'You can\'t have seen him there.',
+          korean: '거기서 그를 봤을 리가 없어.',
+          explanation: 'can\'t have p.p. = 과거 부정 확신',
+          breakdown: { subject: 'You', verb: 'can\'t have seen', object: 'him', modifier: 'there' }
+        },
+        {
+          id: 'u15-s7',
+          unitId: 'unit-15',
+          sentence: 'They could have arrived earlier.',
+          korean: '그들은 더 일찍 도착할 수 있었는데.',
+          explanation: 'could have p.p. = 과거 가능성 (못함)',
+          breakdown: { subject: 'They', verb: 'could have arrived', modifier: 'earlier' }
+        },
+        {
+          id: 'u15-s8',
+          unitId: 'unit-15',
+          sentence: 'I should have called her.',
+          korean: '그녀에게 전화했어야 했는데.',
+          explanation: 'should have p.p. = 후회',
+          breakdown: { subject: 'I', verb: 'should have called', object: 'her' }
+        },
+        {
+          id: 'u15-s9',
+          unitId: 'unit-15',
+          sentence: 'He might have forgotten the appointment.',
+          korean: '약속을 잊어버렸을지도 몰라.',
+          explanation: 'might have p.p. = 과거 불확실 추측',
+          breakdown: { subject: 'He', verb: 'might have forgotten', object: 'the appointment' }
+        },
+        {
+          id: 'u15-s10',
+          unitId: 'unit-15',
+          sentence: 'We must have taken a wrong turn.',
+          korean: '길을 잘못 들었음에 틀림없어.',
+          explanation: 'must have p.p. = 과거 확신',
+          breakdown: { subject: 'We', verb: 'must have taken', object: 'a wrong turn' }
+        },
+        {
+          id: 'u15-s11',
+          unitId: 'unit-15',
+          sentence: 'You shouldn\'t have said that.',
+          korean: '그런 말 안 했어야 했는데.',
+          explanation: 'shouldn\'t have p.p. = 과거 후회 (부정)',
+          breakdown: { subject: 'You', verb: 'shouldn\'t have said', object: 'that' }
+        }
+            ],
       quizzes: [
         {
           id: 'q-ch03-05',
@@ -302,7 +787,35 @@ export const chapter03Data: Chapter = {
           answer: 'cannot have',
           explanation: '과거에 \'~했을 리가 없다\'는 강한 부정 추측이므로 cannot have p.p.가 정답입니다.'
         }
-      ]
+,
+        {
+          id: 'u15-q2',
+          unitId: 'unit-15',
+          type: 'fill-in',
+          question: '"He _____ have been at home." (확신)',
+          options: ['must', 'may', 'can', 'should'],
+          answer: 'must',
+          explanation: '과거 확신은 must have p.p.입니다.'
+        },
+        {
+          id: 'u15-q3',
+          unitId: 'unit-15',
+          type: 'multiple-choice',
+          question: '과거 후회 표현은?',
+          options: ['should have studied', 'must study', 'may study', 'can study'],
+          answer: 'should have studied',
+          explanation: 'should have p.p. = ~했어야 했는데 (후회)'
+        },
+        {
+          id: 'u15-q4',
+          unitId: 'unit-15',
+          type: 'fill-in',
+          question: '"She _____ have left." (추측)',
+          options: ['may', 'must', 'can', 'will'],
+          answer: 'may',
+          explanation: '과거 추측은 may have p.p.입니다.'
+        }
+            ]
     }
   ]
 };

@@ -64,7 +64,80 @@ export const chapter05Data: Chapter = {
           breakdown: { subject: 'She', verb: 'decided', object: 'to study environmental engineering at the national university' },
           tips: 'decide, hope, plan, promise + to부정사!'
         }
-      ],
+,
+        {
+          id: 'u20-s3',
+          unitId: 'unit-20',
+          sentence: 'I want to go home.',
+          korean: '집에 가고 싶어.',
+          explanation: 'to부정사 명사적: want to V = ~하고 싶다',
+          breakdown: { subject: 'I', verb: 'want to go', modifier: 'home' }
+        },
+        {
+          id: 'u20-s4',
+          unitId: 'unit-20',
+          sentence: 'She likes to read books.',
+          korean: '그녀는 책 읽는 것을 좋아해.',
+          explanation: 'to부정사 명사적: like to V',
+          breakdown: { subject: 'She', verb: 'likes to read', object: 'books' }
+        },
+        {
+          id: 'u20-s5',
+          unitId: 'unit-20',
+          sentence: 'He decided to study abroad.',
+          korean: '그는 유학 가기로 결정했다.',
+          explanation: 'to부정사 명사적: decide to V',
+          breakdown: { subject: 'He', verb: 'decided to study', modifier: 'abroad' }
+        },
+        {
+          id: 'u20-s6',
+          unitId: 'unit-20',
+          sentence: 'I need to buy milk.',
+          korean: '우유 사야 해.',
+          explanation: 'to부정사 명사적: need to V',
+          breakdown: { subject: 'I', verb: 'need to buy', object: 'milk' }
+        },
+        {
+          id: 'u20-s7',
+          unitId: 'unit-20',
+          sentence: 'They plan to get married next year.',
+          korean: '그들은 내년에 결혼할 계획이야.',
+          explanation: 'to부정사 명사적: plan to V',
+          breakdown: { subject: 'They', verb: 'plan to get married', modifier: 'next year' }
+        },
+        {
+          id: 'u20-s8',
+          unitId: 'unit-20',
+          sentence: 'She promised to call me.',
+          korean: '그녀는 나에게 전화하기로 약속했다.',
+          explanation: 'to부정사 명사적: promise to V',
+          breakdown: { subject: 'She', verb: 'promised to call', object: 'me' }
+        },
+        {
+          id: 'u20-s9',
+          unitId: 'unit-20',
+          sentence: 'I hope to see you soon.',
+          korean: '곧 뵙기를 바라요.',
+          explanation: 'to부정사 명사적: hope to V',
+          breakdown: { subject: 'I', verb: 'hope to see', object: 'you', modifier: 'soon' }
+        },
+        {
+          id: 'u20-s10',
+          unitId: 'unit-20',
+          sentence: 'He refused to answer the question.',
+          korean: '그는 질문에 답하기를 거부했다.',
+          explanation: 'to부정사 명사적: refuse to V',
+          breakdown: { subject: 'He', verb: 'refused to answer', object: 'the question' }
+        },
+        {
+          id: 'u20-s11',
+          unitId: 'unit-20',
+          sentence: 'We agreed to meet at 3 PM.',
+          korean: '우리는 오후 3시에 만나기로 합의했다.',
+          explanation: 'to부정사 명사적: agree to V',
+          breakdown: { subject: 'We', verb: 'agreed to meet', modifier: 'at 3 PM' }
+        }
+            ],
       quizzes: [
         {
           id: 'q-ch05-01',
@@ -75,7 +148,35 @@ export const chapter05Data: Chapter = {
           answer: 'to write',
           explanation: '주격 보어 자리에서 \'소설을 쓰는 것\'이라는 미래의 꿈을 나타내므로 to부정사 to write가 알맞습니다.'
         }
-      ]
+,
+        {
+          id: 'u20-q2',
+          unitId: 'unit-20',
+          type: 'fill-in',
+          question: '"I want _____ (go) home." (to부정사)',
+          options: ['to go', 'go', 'going', 'went'],
+          answer: 'to go',
+          explanation: 'want to V 형태입니다.'
+        },
+        {
+          id: 'u20-q3',
+          unitId: 'unit-20',
+          type: 'multiple-choice',
+          question: '명사적 용법이 아닌 것?',
+          options: ['I want to eat.', 'To study is important.', 'She likes to swim.', 'He went to Seoul.'],
+          answer: 'He went to Seoul.',
+          explanation: '전치사 to + 명사 = ~에 (명사적 용법 아님)'
+        },
+        {
+          id: 'u20-q4',
+          unitId: 'unit-20',
+          type: 'fill-in',
+          question: '"She decided _____ (leave) early." (to부정사)',
+          options: ['to leave', 'leave', 'leaving', 'left'],
+          answer: 'to leave',
+          explanation: 'decide to V 형태입니다.'
+        }
+            ]
     },
     {
       id: 'unit-21',
@@ -127,7 +228,80 @@ export const chapter05Data: Chapter = {
           breakdown: { verb: 'Do have', subject: 'you', object: 'something warm to drink', modifier: 'on this chilly winter night' },
           tips: 'something + 형용사 + to부정사 어순 암기!'
         }
-      ],
+,
+        {
+          id: 'u21-s3',
+          unitId: 'unit-21',
+          sentence: 'I need a pen to write with.',
+          korean: '쓸 펜이 필요해.',
+          explanation: 'to부정사 형용사적: 명사 + to V = ~할 명사',
+          breakdown: { subject: 'I', verb: 'need', object: 'a pen', modifier: 'to write with' }
+        },
+        {
+          id: 'u21-s4',
+          unitId: 'unit-21',
+          sentence: 'She has a lot of work to do.',
+          korean: '그녀는 할 일이 많아.',
+          explanation: '형용사적 용법: work to do',
+          breakdown: { subject: 'She', verb: 'has', object: 'a lot of work', modifier: 'to do' }
+        },
+        {
+          id: 'u21-s5',
+          unitId: 'unit-21',
+          sentence: 'He bought a new car to drive.',
+          korean: '그는 운전할 새 차를 샀어.',
+          explanation: '형용사적 용법: car to drive',
+          breakdown: { subject: 'He', verb: 'bought', object: 'a new car', modifier: 'to drive' }
+        },
+        {
+          id: 'u21-s6',
+          unitId: 'unit-21',
+          sentence: 'I need someone to help me.',
+          korean: '도와줄 사람이 필요해.',
+          explanation: '형용사적 용법: someone to V',
+          breakdown: { subject: 'I', verb: 'need', object: 'someone', modifier: 'to help me' }
+        },
+        {
+          id: 'u21-s7',
+          unitId: 'unit-21',
+          sentence: 'She has no time to waste.',
+          korean: '그녀는 낭비할 시간이 없어.',
+          explanation: '형용사적 용법: time to waste',
+          breakdown: { subject: 'She', verb: 'has', object: 'no time', modifier: 'to waste' }
+        },
+        {
+          id: 'u21-s8',
+          unitId: 'unit-21',
+          sentence: 'This is a good place to eat.',
+          korean: '여기는 밥 먹기 좋은 곳이야.',
+          explanation: '형용사적 용법: place to V',
+          breakdown: { subject: 'This', verb: 'is', object: 'a good place', modifier: 'to eat' }
+        },
+        {
+          id: 'u21-s9',
+          unitId: 'unit-21',
+          sentence: 'He gave me a book to read.',
+          korean: '그는 읽을 책을 줬어.',
+          explanation: '형용사적 용법: book to read',
+          breakdown: { subject: 'He', verb: 'gave me', object: 'a book', modifier: 'to read' }
+        },
+        {
+          id: 'u21-s10',
+          unitId: 'unit-21',
+          sentence: 'I want something to drink.',
+          korean: '마실 것 좀 주세요.',
+          explanation: '형용사적 용법: something to V',
+          breakdown: { subject: 'I', verb: 'want', object: 'something', modifier: 'to drink' }
+        },
+        {
+          id: 'u21-s11',
+          unitId: 'unit-21',
+          sentence: 'There is nothing to worry about.',
+          korean: '걱정할 것 없어.',
+          explanation: '형용사적 용법: nothing to V',
+          breakdown: { subject: 'There', verb: 'is', object: 'nothing', modifier: 'to worry about' }
+        }
+            ],
       quizzes: [
         {
           id: 'q-ch05-02',
@@ -143,7 +317,35 @@ export const chapter05Data: Chapter = {
           answer: 'I need a pen to write with.',
           explanation: '\'펜을 가지고 쓰다(write with a pen)\'의 관계이므로 전치사 with가 반드시 붙어 있어야 올바른 형용사적 용법입니다.'
         }
-      ]
+,
+        {
+          id: 'u21-q2',
+          unitId: 'unit-21',
+          type: 'fill-in',
+          question: '"I need a pen _____ write." (to부정사 형용사적)',
+          options: ['to', 'for', 'with', 'by'],
+          answer: 'to',
+          explanation: '명사 + to V = ~할 명사'
+        },
+        {
+          id: 'u21-q3',
+          unitId: 'unit-21',
+          type: 'multiple-choice',
+          question: '형용사적 용법은?',
+          options: ['a book to read', 'I go to school.', 'to eat rice', 'He wants to sleep.'],
+          answer: 'a book to read',
+          explanation: '명사 뒤 to부정사가 명사를 수식 = 형용사적 용법'
+        },
+        {
+          id: 'u21-q4',
+          unitId: 'unit-21',
+          type: 'fill-in',
+          question: '"She has work _____ do." (to부정사)',
+          options: ['to', 'for', 'of', 'by'],
+          answer: 'to',
+          explanation: 'work to do = 할 일'
+        }
+            ]
     },
     {
       id: 'unit-22',
@@ -186,7 +388,80 @@ export const chapter05Data: Chapter = {
           breakdown: { subject: 'The devoted boy', verb: 'grew up', modifier: 'to become a compassionate medical doctor' },
           tips: 'grew up to be는 목적이 아니라 순차적인 결과!'
         }
-      ],
+,
+        {
+          id: 'u22-s3',
+          unitId: 'unit-22',
+          sentence: 'I study hard to pass the exam.',
+          korean: '시험에 합격하려고 열심히 공부해.',
+          explanation: 'to부정사 부사적(목적): to V = ~하기 위해',
+          breakdown: { subject: 'I', verb: 'study hard', modifier: 'to pass the exam' }
+        },
+        {
+          id: 'u22-s4',
+          unitId: 'unit-22',
+          sentence: 'She woke up early to catch the bus.',
+          korean: '버스 타려고 일찍 일어났어.',
+          explanation: '부사적 용법(목적)',
+          breakdown: { subject: 'She', verb: 'woke up early', modifier: 'to catch the bus' }
+        },
+        {
+          id: 'u22-s5',
+          unitId: 'unit-22',
+          sentence: 'He went to the store to buy bread.',
+          korean: '빵 사러 가게에 갔어.',
+          explanation: '부사적 용법(목적)',
+          breakdown: { subject: 'He', verb: 'went to the store', modifier: 'to buy bread' }
+        },
+        {
+          id: 'u22-s6',
+          unitId: 'unit-22',
+          sentence: 'I was happy to hear the news.',
+          korean: '그 소식 들으니 기뻤어.',
+          explanation: '부사적 용법(원인/감정): to V = ~라서',
+          breakdown: { subject: 'I', verb: 'was happy', modifier: 'to hear the news' }
+        },
+        {
+          id: 'u22-s7',
+          unitId: 'unit-22',
+          sentence: 'She is too young to drive.',
+          korean: '그녀는 운전하기에 너무 어려.',
+          explanation: 'too ~ to V = 너무 ~해서 ~할 수 없다',
+          breakdown: { subject: 'She', verb: 'is too young', modifier: 'to drive' }
+        },
+        {
+          id: 'u22-s8',
+          unitId: 'unit-22',
+          sentence: 'He is rich enough to buy a house.',
+          korean: '그는 집 살 만큼 부자야.',
+          explanation: 'enough to V = ~할 만큼 충분히',
+          breakdown: { subject: 'He', verb: 'is rich enough', modifier: 'to buy a house' }
+        },
+        {
+          id: 'u22-s9',
+          unitId: 'unit-22',
+          sentence: 'I got up early in order to study.',
+          korean: '공부하려고 일찍 일어났어.',
+          explanation: 'in order to V = ~하기 위해 (공식적)',
+          breakdown: { subject: 'I', verb: 'got up early', modifier: 'in order to study' }
+        },
+        {
+          id: 'u22-s10',
+          unitId: 'unit-22',
+          sentence: 'She was sad to see the movie ending.',
+          korean: '영화 결말 보고 슬펐어.',
+          explanation: '부사적 용법(원인)',
+          breakdown: { subject: 'She', verb: 'was sad', modifier: 'to see the movie ending' }
+        },
+        {
+          id: 'u22-s11',
+          unitId: 'unit-22',
+          sentence: 'They left early so as not to miss the train.',
+          korean: '기차 놓치지 않으려고 일찍 출발했어.',
+          explanation: 'so as not to V = ~하지 않기 위해',
+          breakdown: { subject: 'They', verb: 'left early', modifier: 'so as not to miss the train' }
+        }
+            ],
       quizzes: [
         {
           id: 'q-ch05-03',
@@ -202,7 +477,35 @@ export const chapter05Data: Chapter = {
           answer: 'She was excited to win the first prize.',
           explanation: '1, 2, 4번은 모두 \'~하기 위해\'(목적)이지만, 3번은 1등 상을 타서 신이 났다는 \'감정의 원인\' 용법입니다.'
         }
-      ]
+,
+        {
+          id: 'u22-q2',
+          unitId: 'unit-22',
+          type: 'fill-in',
+          question: '"I study hard _____ pass the exam." (목적)',
+          options: ['to', 'for', 'in', 'at'],
+          answer: 'to',
+          explanation: 'to V = ~하기 위해 (목적)'
+        },
+        {
+          id: 'u22-q3',
+          unitId: 'unit-22',
+          type: 'multiple-choice',
+          question: 'too ~ to V의 의미는?',
+          options: ['너무 ~해서 ~할 수 없다', '~하기에 충분하다', '~하기를 원한다', '~할予定이다'],
+          answer: '너무 ~해서 ~할 수 없다',
+          explanation: 'too young to drive = 너무 어려서 운전 못 함'
+        },
+        {
+          id: 'u22-q4',
+          unitId: 'unit-22',
+          type: 'fill-in',
+          question: '"He is rich _____ to buy a yacht." (enough)',
+          options: ['enough', 'too', 'so', 'very'],
+          answer: 'enough',
+          explanation: 'enough to V = ~할 만큼 충분히'
+        }
+            ]
     },
     {
       id: 'unit-23',
@@ -254,7 +557,80 @@ export const chapter05Data: Chapter = {
           breakdown: { subject: 'The little boy', verb: 'was', complement: 'too short', modifier: 'to reach the high book shelf' },
           tips: 'too 형용사 to V = 너무 ~해서 ...할 수 없다!'
         }
-      ],
+,
+        {
+          id: 'u23-s3',
+          unitId: 'unit-23',
+          sentence: 'This is a gift for you to enjoy.',
+          korean: '이건 네가 즐기라고 주는 선물이야.',
+          explanation: 'for + 명사(의무주) + to V',
+          breakdown: { subject: 'This', verb: 'is', object: 'a gift', modifier: 'for you to enjoy' }
+        },
+        {
+          id: 'u23-s4',
+          unitId: 'unit-23',
+          sentence: 'I have a question for you to answer.',
+          korean: '네가 답할 질문이 있어.',
+          explanation: 'for + 목적격 + to V',
+          breakdown: { subject: 'I', verb: 'have', object: 'a question', modifier: 'for you to answer' }
+        },
+        {
+          id: 'u23-s5',
+          unitId: 'unit-23',
+          sentence: 'It\'s time for us to leave.',
+          korean: '우리 갈 시간이야.',
+          explanation: 'It\'s time for + 목적격 + to V',
+          breakdown: { subject: 'It', verb: 'is time', modifier: 'for us to leave' }
+        },
+        {
+          id: 'u23-s6',
+          unitId: 'unit-23',
+          sentence: 'The movie was too boring to watch.',
+          korean: '영화가 너무 지루해서 못 보겠더라.',
+          explanation: 'too ~ to V',
+          breakdown: { subject: 'The movie', verb: 'was too boring', modifier: 'to watch' }
+        },
+        {
+          id: 'u23-s7',
+          unitId: 'unit-23',
+          sentence: 'He is old enough to know better.',
+          korean: '그는 분별할 만큼 나이가 들었어.',
+          explanation: 'enough to V',
+          breakdown: { subject: 'He', verb: 'is old enough', modifier: 'to know better' }
+        },
+        {
+          id: 'u23-s8',
+          unitId: 'unit-23',
+          sentence: 'This coffee is too hot to drink.',
+          korean: '이 커피는 너무 뜨거워서 못 마셔.',
+          explanation: 'too ~ to V',
+          breakdown: { subject: 'This coffee', verb: 'is too hot', modifier: 'to drink' }
+        },
+        {
+          id: 'u23-s9',
+          unitId: 'unit-23',
+          sentence: 'She is smart enough to solve the problem.',
+          korean: '그녀는 문제를 풀 만큼 똑똑해.',
+          explanation: 'enough to V',
+          breakdown: { subject: 'She', verb: 'is smart enough', modifier: 'to solve the problem' }
+        },
+        {
+          id: 'u23-s10',
+          unitId: 'unit-23',
+          sentence: 'It\'s important for students to study hard.',
+          korean: '학생들이 열심히 공부하는 게 중요해.',
+          explanation: 'for + 목적격 + to V',
+          breakdown: { subject: 'It', verb: 'is important', modifier: 'for students to study hard' }
+        },
+        {
+          id: 'u23-s11',
+          unitId: 'unit-23',
+          sentence: 'The book was interesting enough to read twice.',
+          korean: '그 책은 두 번 읽을 만큼 재미있었어.',
+          explanation: 'enough to V',
+          breakdown: { subject: 'The book', verb: 'was interesting enough', modifier: 'to read twice' }
+        }
+            ],
       quizzes: [
         {
           id: 'q-ch05-04',
@@ -265,7 +641,35 @@ export const chapter05Data: Chapter = {
           answer: 'of',
           explanation: 'polite(공손한)는 사람의 인성과 태도를 나타내는 형용사이므로 의미상 주어 앞에 of를 씁니다.'
         }
-      ]
+,
+        {
+          id: 'u23-q2',
+          unitId: 'unit-23',
+          type: 'fill-in',
+          question: '"It\'s time _____ us to go." (for + 목적격)',
+          options: ['for', 'to', 'of', 'by'],
+          answer: 'for',
+          explanation: 'It\'s time for + 목적격 + to V'
+        },
+        {
+          id: 'u23-q3',
+          unitId: 'unit-23',
+          type: 'multiple-choice',
+          question: 'too ~ to V와 반대 의미는?',
+          options: ['enough to V', 'so ~ that', 'in order to', 'so as to'],
+          answer: 'enough to V',
+          explanation: 'enough to V = ~할 만큼 충분히 (긍정)'
+        },
+        {
+          id: 'u23-q4',
+          unitId: 'unit-23',
+          type: 'fill-in',
+          question: '"This is too difficult _____ me to understand." (for)',
+          options: ['for', 'to', 'of', 'by'],
+          answer: 'for',
+          explanation: 'for + 목적격 + to V = ~가 ~하기에'
+        }
+            ]
     }
   ]
 };

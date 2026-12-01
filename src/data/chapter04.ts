@@ -56,7 +56,80 @@ export const chapter04Data: Chapter = {
           breakdown: { subject: 'Korean culture and pop music', verb: 'are loved', modifier: 'by millions around the globe' },
           tips: '새로운 주어에 be동사의 인칭과 수를 일치시키는 것이 핵심!'
         }
-      ],
+,
+        {
+          id: 'u16-s3',
+          unitId: 'unit-16',
+          sentence: 'The letter was written by my sister.',
+          korean: '편지는 내 여동생이 썼어.',
+          explanation: '수동태: be + p.p. = ~에 의해 ~되다',
+          breakdown: { subject: 'The letter', verb: 'was written', modifier: 'by my sister' }
+        },
+        {
+          id: 'u16-s4',
+          unitId: 'unit-16',
+          sentence: 'English is spoken all over the world.',
+          korean: '영어는 전 세계에서 쓰인다.',
+          explanation: '수동태: is + p.p. = 일반적 사실',
+          breakdown: { subject: 'English', verb: 'is spoken', modifier: 'all over the world' }
+        },
+        {
+          id: 'u16-s5',
+          unitId: 'unit-16',
+          sentence: 'The window was broken by the wind.',
+          korean: '창문이 바람에 깨졌어.',
+          explanation: '수동태 과거: was + p.p.',
+          breakdown: { subject: 'The window', verb: 'was broken', modifier: 'by the wind' }
+        },
+        {
+          id: 'u16-s6',
+          unitId: 'unit-16',
+          sentence: 'This book was published in 2020.',
+          korean: '이 책은 2020년에 출판됐다.',
+          explanation: '수동태 과거: was + p.p.',
+          breakdown: { subject: 'This book', verb: 'was published', modifier: 'in 2020' }
+        },
+        {
+          id: 'u16-s7',
+          unitId: 'unit-16',
+          sentence: 'The cake is made by my mother.',
+          korean: '케이크는 엄마가 만드셔.',
+          explanation: '수동태 현재: is + p.p.',
+          breakdown: { subject: 'The cake', verb: 'is made', modifier: 'by my mother' }
+        },
+        {
+          id: 'u16-s8',
+          unitId: 'unit-16',
+          sentence: 'The room will be cleaned tomorrow.',
+          korean: '방은 내일 청소될 거야.',
+          explanation: '수동태 미래: will be + p.p.',
+          breakdown: { subject: 'The room', verb: 'will be cleaned', modifier: 'tomorrow' }
+        },
+        {
+          id: 'u16-s9',
+          unitId: 'unit-16',
+          sentence: 'The car has been repaired.',
+          korean: '차가 수리됐다.',
+          explanation: '수동태 현재완료: has been + p.p.',
+          breakdown: { subject: 'The car', verb: 'has been repaired' }
+        },
+        {
+          id: 'u16-s10',
+          unitId: 'unit-16',
+          sentence: 'Dinner is being cooked right now.',
+          korean: '저녁이 지금 요리되고 있어.',
+          explanation: '수동태 진행: is being + p.p.',
+          breakdown: { subject: 'Dinner', verb: 'is being cooked', modifier: 'right now' }
+        },
+        {
+          id: 'u16-s11',
+          unitId: 'unit-16',
+          sentence: 'The thief was caught by the police.',
+          korean: '도둑이 경찰에게 잡혔다.',
+          explanation: '수동태 과거: was + p.p. by',
+          breakdown: { subject: 'The thief', verb: 'was caught', modifier: 'by the police' }
+        }
+            ],
       quizzes: [
         {
           id: 'q-ch04-01',
@@ -67,7 +140,35 @@ export const chapter04Data: Chapter = {
           answer: 'was written',
           explanation: '10년 전(ten years ago) 과거의 일이며 소설이 쓰인 것이므로 과거 수동태 was written이 정답입니다.'
         }
-      ]
+,
+        {
+          id: 'u16-q2',
+          unitId: 'unit-16',
+          type: 'fill-in',
+          question: '"The song _____ (sing) by IU." (수동태)',
+          options: ['was sung', 'sang', 'is sing', 'sung'],
+          answer: 'was sung',
+          explanation: '수동태는 be + p.p.이므로 was sung입니다.'
+        },
+        {
+          id: 'u16-q3',
+          unitId: 'unit-16',
+          type: 'multiple-choice',
+          question: '수동태가 아닌 것은?',
+          options: ['The letter was sent.', 'She sent the letter.', 'It was made in Korea.', 'He was praised.'],
+          answer: 'She sent the letter.',
+          explanation: '능동태(She sent)는 수동태가 아닙니다.'
+        },
+        {
+          id: 'u16-q4',
+          unitId: 'unit-16',
+          type: 'fill-in',
+          question: '"The house _____ (build) last year." (수동태)',
+          options: ['was built', 'built', 'is build', 'building'],
+          answer: 'was built',
+          explanation: '과거 수동태는 was + p.p.입니다.'
+        }
+            ]
     },
     {
       id: 'unit-17',
@@ -111,7 +212,80 @@ export const chapter04Data: Chapter = {
           breakdown: { subject: 'The severe plastic waste dilemma', verb: 'can be resolved', modifier: 'through collective efforts' },
           tips: '조동사 뒤 수동태는 [조동사 + be p.p.]!'
         }
-      ],
+,
+        {
+          id: 'u17-s3',
+          unitId: 'unit-17',
+          sentence: 'The work is being done now.',
+          korean: '일이 지금 진행되고 있어.',
+          explanation: '진행 수동: is being + p.p.',
+          breakdown: { subject: 'The work', verb: 'is being done', modifier: 'now' }
+        },
+        {
+          id: 'u17-s4',
+          unitId: 'unit-17',
+          sentence: 'The project was finished yesterday.',
+          korean: '프로젝트가 어제 끝났어.',
+          explanation: '과거 수동: was + p.p.',
+          breakdown: { subject: 'The project', verb: 'was finished', modifier: 'yesterday' }
+        },
+        {
+          id: 'u17-s5',
+          unitId: 'unit-17',
+          sentence: 'The food will be served soon.',
+          korean: '음식이 곧 나올 거야.',
+          explanation: '미래 수동: will be + p.p.',
+          breakdown: { subject: 'The food', verb: 'will be served', modifier: 'soon' }
+        },
+        {
+          id: 'u17-s6',
+          unitId: 'unit-17',
+          sentence: 'The room can be reserved online.',
+          korean: '방은 온라인으로 예약할 수 있어.',
+          explanation: '조동사 수동: can be + p.p.',
+          breakdown: { subject: 'The room', verb: 'can be reserved', modifier: 'online' }
+        },
+        {
+          id: 'u17-s7',
+          unitId: 'unit-17',
+          sentence: 'The problem has been solved.',
+          korean: '문제가 해결됐다.',
+          explanation: '현재완료 수동: has been + p.p.',
+          breakdown: { subject: 'The problem', verb: 'has been solved' }
+        },
+        {
+          id: 'u17-s8',
+          unitId: 'unit-17',
+          sentence: 'The movie is being watched by many people.',
+          korean: '그 영화는 많은 사람이 보고 있어.',
+          explanation: '진행 수동: is being + p.p.',
+          breakdown: { subject: 'The movie', verb: 'is being watched', modifier: 'by many people' }
+        },
+        {
+          id: 'u17-s9',
+          unitId: 'unit-17',
+          sentence: 'The house was being painted when I visited.',
+          korean: '내가 방문했을 때 집이 칠해지고 있었어.',
+          explanation: '과거진행 수동: was being + p.p.',
+          breakdown: { subject: 'The house', verb: 'was being painted', modifier: 'when I visited' }
+        },
+        {
+          id: 'u17-s10',
+          unitId: 'unit-17',
+          sentence: 'The report must be submitted by Friday.',
+          korean: '보고서는 금요일까지 제출해야 해.',
+          explanation: '조동사 수동: must be + p.p.',
+          breakdown: { subject: 'The report', verb: 'must be submitted', modifier: 'by Friday' }
+        },
+        {
+          id: 'u17-s11',
+          unitId: 'unit-17',
+          sentence: 'The song was being sung at the concert.',
+          korean: '콘서트에서 노래가 불리고 있었어.',
+          explanation: '과거진행 수동: was being + p.p.',
+          breakdown: { subject: 'The song', verb: 'was being sung', modifier: 'at the concert' }
+        }
+            ],
       quizzes: [
         {
           id: 'q-ch04-02',
@@ -122,7 +296,35 @@ export const chapter04Data: Chapter = {
           answer: 'is being repaired',
           explanation: '지금 한창 고쳐지는 중이므로 진행 수동태 is being repaired가 맞습니다.'
         }
-      ]
+,
+        {
+          id: 'u17-q2',
+          unitId: 'unit-17',
+          type: 'fill-in',
+          question: '"The car _____ (repair) now." (진행 수동)',
+          options: ['is being repaired', 'is repaired', 'was repaired', 'repairing'],
+          answer: 'is being repaired',
+          explanation: '진행 수동은 is being + p.p.입니다.'
+        },
+        {
+          id: 'u17-q3',
+          unitId: 'unit-17',
+          type: 'multiple-choice',
+          question: '미래 수동태는?',
+          options: ['will be done', 'will do', 'is done', 'was done'],
+          answer: 'will be done',
+          explanation: '미래 수동은 will be + p.p.입니다.'
+        },
+        {
+          id: 'u17-q4',
+          unitId: 'unit-17',
+          type: 'fill-in',
+          question: '"The letter _____ (send) tomorrow." (미래 수동)',
+          options: ['will be sent', 'will send', 'is sent', 'was sent'],
+          answer: 'will be sent',
+          explanation: 'will be + p.p. = 미래 수동'
+        }
+            ]
     },
     {
       id: 'unit-18',
@@ -173,7 +375,80 @@ export const chapter04Data: Chapter = {
           breakdown: { subject: 'The lazy workers', verb: 'were made', complement: 'to clean the entire warehouse', modifier: 'before sunset' },
           tips: '사역동사 make 수동태는 반드시 [be made to V]!'
         }
-      ],
+,
+        {
+          id: 'u18-s3',
+          unitId: 'unit-18',
+          sentence: 'She was given a beautiful ring.',
+          korean: '그녀는 아름다운 반지를 받았다.',
+          explanation: '4형식 수동: was given (간목+직목)',
+          breakdown: { subject: 'She', verb: 'was given', object: 'a beautiful ring' }
+        },
+        {
+          id: 'u18-s4',
+          unitId: 'unit-18',
+          sentence: 'He was asked to leave the room.',
+          korean: '그는 방을 나가달라는 요청을 받았다.',
+          explanation: '5형식 수동: was asked to V',
+          breakdown: { subject: 'He', verb: 'was asked', modifier: 'to leave the room' }
+        },
+        {
+          id: 'u18-s5',
+          unitId: 'unit-18',
+          sentence: 'The baby was named Tom by his parents.',
+          korean: '아기는 부모님에 의해 톰이라고 이름 지어졌다.',
+          explanation: '5형식 수동: was named',
+          breakdown: { subject: 'The baby', verb: 'was named', object: 'Tom', modifier: 'by his parents' }
+        },
+        {
+          id: 'u18-s6',
+          unitId: 'unit-18',
+          sentence: 'I was told the news yesterday.',
+          korean: '어제 그 소식을 들었다.',
+          explanation: '4형식 수동: was told',
+          breakdown: { subject: 'I', verb: 'was told', object: 'the news', modifier: 'yesterday' }
+        },
+        {
+          id: 'u18-s7',
+          unitId: 'unit-18',
+          sentence: 'The letter was sent to her yesterday.',
+          korean: '편지가 어제 그녀에게 보내졌다.',
+          explanation: '수동 + 전치사 to',
+          breakdown: { subject: 'The letter', verb: 'was sent', modifier: 'to her yesterday' }
+        },
+        {
+          id: 'u18-s8',
+          unitId: 'unit-18',
+          sentence: 'He was made to apologize.',
+          korean: '그는 사과하게 되었다.',
+          explanation: '사역 수동: was made to V',
+          breakdown: { subject: 'He', verb: 'was made', modifier: 'to apologize' }
+        },
+        {
+          id: 'u18-s9',
+          unitId: 'unit-18',
+          sentence: 'The book was written for children.',
+          korean: '그 책은 아이들을 위해 쓰였다.',
+          explanation: '수동 + 전치사 for',
+          breakdown: { subject: 'The book', verb: 'was written', modifier: 'for children' }
+        },
+        {
+          id: 'u18-s10',
+          unitId: 'unit-18',
+          sentence: 'She was surprised at the gift.',
+          korean: '그녀는 선물에 놀랐다.',
+          explanation: '수동 + 전치사 at',
+          breakdown: { subject: 'She', verb: 'was surprised', modifier: 'at the gift' }
+        },
+        {
+          id: 'u18-s11',
+          unitId: 'unit-18',
+          sentence: 'The baby was taken care of by grandma.',
+          korean: '아기는 할머니가 돌봤다.',
+          explanation: '수동 + 관용구 take care of',
+          breakdown: { subject: 'The baby', verb: 'was taken care of', modifier: 'by grandma' }
+        }
+            ],
       quizzes: [
         {
           id: 'q-ch04-03',
@@ -184,7 +459,35 @@ export const chapter04Data: Chapter = {
           answer: 'to clean',
           explanation: '사역동사 make가 수동태 be made가 되면 목적격 보어 자리에 to부정사(to clean)가 살아납니다.'
         }
-      ]
+,
+        {
+          id: 'u18-q2',
+          unitId: 'unit-18',
+          type: 'fill-in',
+          question: '"I _____ (give) a present by her." (4형식 수동)',
+          options: ['was given', 'gave', 'was gave', 'given'],
+          answer: 'was given',
+          explanation: '4형식 수동은 was given입니다.'
+        },
+        {
+          id: 'u18-q3',
+          unitId: 'unit-18',
+          type: 'multiple-choice',
+          question: '5형식 수동태 예시는?',
+          options: ['He was asked to come.', 'He asked me.', 'He was tall.', 'He came early.'],
+          answer: 'He was asked to come.',
+          explanation: 'was asked to V = 5형식 수동'
+        },
+        {
+          id: 'u18-q4',
+          unitId: 'unit-18',
+          type: 'fill-in',
+          question: '"The room was cleaned _____ me." (by 사용)',
+          options: ['by', 'to', 'for', 'at'],
+          answer: 'by',
+          explanation: '행위자는 by로 나타냅니다.'
+        }
+            ]
     },
     {
       id: 'unit-19',
@@ -228,7 +531,80 @@ export const chapter04Data: Chapter = {
           breakdown: { subject: 'Jeju Island', verb: 'is known', modifier: 'widely, for its scenic beaches and unique black stones' },
           tips: '~로 유명하다 = be known for!'
         }
-      ],
+,
+        {
+          id: 'u19-s3',
+          unitId: 'unit-19',
+          sentence: 'The floor was cleaned with a mop.',
+          korean: '바닥이 걸레로 닦였다.',
+          explanation: 'by 대신 with 사용',
+          breakdown: { subject: 'The floor', verb: 'was cleaned', modifier: 'with a mop' }
+        },
+        {
+          id: 'u19-s4',
+          unitId: 'unit-19',
+          sentence: 'He is known as a great singer.',
+          korean: '그는 위대한 가수로 알려져 있다.',
+          explanation: 'by 대신 as 사용',
+          breakdown: { subject: 'He', verb: 'is known', modifier: 'as a great singer' }
+        },
+        {
+          id: 'u19-s5',
+          unitId: 'unit-19',
+          sentence: 'The window was covered with dust.',
+          korean: '창문이 먼지로 덮여 있었다.',
+          explanation: 'by 대신 with',
+          breakdown: { subject: 'The window', verb: 'was covered', modifier: 'with dust' }
+        },
+        {
+          id: 'u19-s6',
+          unitId: 'unit-19',
+          sentence: 'The cake was made of chocolate.',
+          korean: '케이크는 초콜릿으로 만들어졌다.',
+          explanation: 'by 대신 of',
+          breakdown: { subject: 'The cake', verb: 'was made', modifier: 'of chocolate' }
+        },
+        {
+          id: 'u19-s7',
+          unitId: 'unit-19',
+          sentence: 'She was interested in art.',
+          korean: '그녀는 예술에 관심이 있었다.',
+          explanation: 'by 대신 in',
+          breakdown: { subject: 'She', verb: 'was interested', modifier: 'in art' }
+        },
+        {
+          id: 'u19-s8',
+          unitId: 'unit-19',
+          sentence: 'The letter was written in English.',
+          korean: '편지는 영어로 쓰였다.',
+          explanation: 'by 대신 in',
+          breakdown: { subject: 'The letter', verb: 'was written', modifier: 'in English' }
+        },
+        {
+          id: 'u19-s9',
+          unitId: 'unit-19',
+          sentence: 'He was surprised at the news.',
+          korean: '그는 그 소식에 놀랐다.',
+          explanation: 'by 대신 at',
+          breakdown: { subject: 'He', verb: 'was surprised', modifier: 'at the news' }
+        },
+        {
+          id: 'u19-s10',
+          unitId: 'unit-19',
+          sentence: 'The room was filled with books.',
+          korean: '방이 책으로 가득 찼다.',
+          explanation: 'by 대신 with',
+          breakdown: { subject: 'The room', verb: 'was filled', modifier: 'with books' }
+        },
+        {
+          id: 'u19-s11',
+          unitId: 'unit-19',
+          sentence: 'The problem was solved by the team.',
+          korean: '문제가 팀에 의해 해결됐다.',
+          explanation: '행위자가 명확하면 by 사용',
+          breakdown: { subject: 'The problem', verb: 'was solved', modifier: 'by the team' }
+        }
+            ],
       quizzes: [
         {
           id: 'q-ch04-04',
@@ -239,7 +615,35 @@ export const chapter04Data: Chapter = {
           answer: 'with',
           explanation: '\'~로 가득 차다\'는 be filled with 관용 표현이므로 with가 정답입니다.'
         }
-      ]
+,
+        {
+          id: 'u19-q2',
+          unitId: 'unit-19',
+          type: 'fill-in',
+          question: '"He is known _____ a doctor." (as 사용)',
+          options: ['as', 'by', 'with', 'of'],
+          answer: 'as',
+          explanation: '~로 알려진 = be known as'
+        },
+        {
+          id: 'u19-q3',
+          unitId: 'unit-19',
+          type: 'multiple-choice',
+          question: 'by 대신 쓸 수 없는 것?',
+          options: ['with (도구)', 'in (재료/언어)', 'as (자격)', 'by (행위자)'],
+          answer: 'by (행위자)',
+          explanation: '행위자는 반드시 by를 사용합니다.'
+        },
+        {
+          id: 'u19-q4',
+          unitId: 'unit-19',
+          type: 'fill-in',
+          question: '"The floor was cleaned _____ a mop." (with)',
+          options: ['with', 'by', 'of', 'in'],
+          answer: 'with',
+          explanation: '도구는 with로 표현합니다.'
+        }
+            ]
     }
   ]
 };
