@@ -130,7 +130,48 @@ export const chapter02Data: Chapter = {
           explanation: '변치 않는 과학적 사실이므로 주어(Water)에 맞춰 boils 단수 현재형을 씁니다.',
           breakdown: { subject: 'Water', verb: 'boils', modifier: 'at 100 degrees Celsius' }
         }
-      ],
+,
+        {
+          id: 'u6-s7',
+          unitId: 'unit-06',
+          sentence: 'My brother works at a big hospital downtown.',
+          korean: '내 형은 시내 큰 병원에서 일한다.',
+          explanation: '3인칭 단수 주어이므로 works에 -s가 붙습니다.',
+          breakdown: { subject: 'My brother', verb: 'works', modifier: 'at a big hospital downtown' }
+        },
+        {
+          id: 'u6-s8',
+          unitId: 'unit-06',
+          sentence: 'Do you like spicy food?',
+          korean: '매운 음식 좋아하세요?',
+          explanation: '일반동사 의문문은 Do/Does + 주어 + 동사원형입니다.',
+          breakdown: { subject: 'you', verb: 'Do like', object: 'spicy food' }
+        },
+        {
+          id: 'u6-s9',
+          unitId: 'unit-06',
+          sentence: 'My parents don\'t watch TV on weekdays.',
+          korean: '부모님은 평일에 TV를 안 보신다.',
+          explanation: '부정문은 don\'t + 동사원형입니다.',
+          breakdown: { subject: 'My parents', verb: 'don\'t watch', object: 'TV', modifier: 'on weekdays' }
+        },
+        {
+          id: 'u6-s10',
+          unitId: 'unit-06',
+          sentence: 'How often does she go to the gym?',
+          korean: '그녀는 헬스장에 얼마나 자주 가나요?',
+          explanation: '빈도 의문문: How often + does + 주어 + 동사원형?',
+          breakdown: { subject: 'she', verb: 'does go', object: 'to the gym', modifier: 'How often' }
+        },
+        {
+          id: 'u6-s11',
+          unitId: 'unit-06',
+          sentence: 'The train leaves at 6 PM every day.',
+          korean: '기차는 매일 오후 6시에 출발한다.',
+          explanation: '일정 표현은 현재시제로 나타냅니다.',
+          breakdown: { subject: 'The train', verb: 'leaves', modifier: 'at 6 PM every day' }
+        }
+            ],
       quizzes: [
         {
           id: 'u6-q1',
@@ -155,7 +196,26 @@ export const chapter02Data: Chapter = {
           answer: 'is',
           explanation: '지구가 둥근 것은 변함없는 진리이므로 단수 현재형 is를 씁니다.'
         }
-      ]
+,
+        {
+          id: 'u6-q3',
+          unitId: 'unit-06',
+          type: 'fill-in',
+          question: '"My sister _____ (study) English every night."',
+          options: ['studies', 'study', 'is studying', 'studied'],
+          answer: 'studies',
+          explanation: '3인칭 단수이므로 studies가 정답입니다.'
+        },
+        {
+          id: 'u6-q4',
+          unitId: 'unit-06',
+          type: 'multiple-choice',
+          question: '현재시제가 아닌 것은?',
+          options: ['She plays tennis.', 'He is reading now.', 'They eat at 8.', 'The sun rises.'],
+          answer: 'He is reading now.',
+          explanation: '현재진행형은 현재시제가 아닙니다.'
+        }
+            ]
     },
     {
       id: 'unit-07',
@@ -228,7 +288,56 @@ export const chapter02Data: Chapter = {
           explanation: '규칙 동사 play에 -ed를 붙여 과거의 행동을 나타냅니다.',
           breakdown: { subject: 'They', verb: 'played', object: 'soccer', modifier: 'after school' }
         }
-      ],
+,
+        {
+          id: 'u7-s6',
+          unitId: 'unit-07',
+          sentence: 'I visited Paris last summer.',
+          korean: '작년 여름에 파리를 방문했다.',
+          explanation: '과거 특정 시점(last summer)이므로 과거시제입니다.',
+          breakdown: { subject: 'I', verb: 'visited', object: 'Paris', modifier: 'last summer' }
+        },
+        {
+          id: 'u7-s7',
+          unitId: 'unit-07',
+          sentence: 'She didn\'t finish her homework yesterday.',
+          korean: '어제 숙제를 끝내지 못했다.',
+          explanation: '과거 부정: didn\'t + 동사원형',
+          breakdown: { subject: 'She', verb: 'didn\'t finish', object: 'her homework', modifier: 'yesterday' }
+        },
+        {
+          id: 'u7-s8',
+          unitId: 'unit-07',
+          sentence: 'Did you watch the game last night?',
+          korean: '어젯밤에 경기 봤어?',
+          explanation: '과거 의문: Did + 주어 + 동사원형?',
+          breakdown: { subject: 'you', verb: 'Did watch', object: 'the game', modifier: 'last night' }
+        },
+        {
+          id: 'u7-s9',
+          unitId: 'unit-07',
+          sentence: 'They moved to Seoul in 2019.',
+          korean: '2019년에 서울로 이사했다.',
+          explanation: '명확한 과거 시점(2019년)이므로 과거시제입니다.',
+          breakdown: { subject: 'They', verb: 'moved', modifier: 'to Seoul in 2019' }
+        },
+        {
+          id: 'u7-s10',
+          unitId: 'unit-07',
+          sentence: 'We were happy at the party.',
+          korean: '파티에서幸福했다.',
+          explanation: '과거 상태: was/were',
+          breakdown: { subject: 'We', verb: 'were', modifier: 'happy at the party' }
+        },
+        {
+          id: 'u7-s11',
+          unitId: 'unit-07',
+          sentence: 'He lost his phone on the subway.',
+          korean: '지하철에서 핸드폰을 잃어버렸다.',
+          explanation: '과거 한순간의 사건이므로 과거시제입니다.',
+          breakdown: { subject: 'He', verb: 'lost', object: 'his phone', modifier: 'on the subway' }
+        }
+            ],
       quizzes: [
         {
           id: 'u7-q1',
@@ -239,7 +348,35 @@ export const chapter02Data: Chapter = {
           answer: 'met',
           explanation: 'yesterday가 있으므로 meet의 불규칙 과거형 met이 정답입니다.'
         }
-      ]
+,
+        {
+          id: 'u7-q2',
+          unitId: 'unit-07',
+          type: 'fill-in',
+          question: '"Yesterday, I _____ (go) to the library."',
+          options: ['went', 'go', 'gone', 'going'],
+          answer: 'went',
+          explanation: 'yesterday가 있으므로 과거형 went입니다.'
+        },
+        {
+          id: 'u7-q3',
+          unitId: 'unit-07',
+          type: 'multiple-choice',
+          question: '과거시제가 아닌 것은?',
+          options: ['She cooked dinner.', 'He is cooking now.', 'They played soccer.', 'I called her.'],
+          answer: 'He is cooking now.',
+          explanation: '현재진행형은 과거시제가 아닙니다.'
+        },
+        {
+          id: 'u7-q4',
+          unitId: 'unit-07',
+          type: 'fill-in',
+          question: '"_____ you _____ (see) the movie last week?"',
+          options: ['Did, see', 'Do, see', 'Did, saw', 'Are, see'],
+          answer: 'Did, see',
+          explanation: 'Did + 주어 + 동사원형이므로 Did you see입니다.'
+        }
+            ]
     },
     {
       id: 'unit-08',
@@ -303,7 +440,64 @@ export const chapter02Data: Chapter = {
           explanation: '이미 미리 계획하고 결정해둔 여행 일정이므로 be going to travel을 씁니다.',
           breakdown: { subject: 'We', verb: 'are going to travel', modifier: 'to London / this summer' }
         }
-      ],
+,
+        {
+          id: 'u8-s5',
+          unitId: 'unit-08',
+          sentence: 'I will call you when I get home.',
+          korean: '집에 도착하면 전화할게.',
+          explanation: 'will은 즉흥적 미래를 나타냅니다.',
+          breakdown: { subject: 'I', verb: 'will call', object: 'you', modifier: 'when I get home' }
+        },
+        {
+          id: 'u8-s6',
+          unitId: 'unit-08',
+          sentence: 'We are going to visit Japan next month.',
+          korean: '다음 달에 일본 갈 예정이야.',
+          explanation: 'be going to는 계획된 미래입니다.',
+          breakdown: { subject: 'We', verb: 'are going to visit', object: 'Japan', modifier: 'next month' }
+        },
+        {
+          id: 'u8-s7',
+          unitId: 'unit-08',
+          sentence: 'It will rain tomorrow.',
+          korean: '내일 비 올 거야.',
+          explanation: 'will은 미래 예측에도 사용됩니다.',
+          breakdown: { subject: 'It', verb: 'will rain', modifier: 'tomorrow' }
+        },
+        {
+          id: 'u8-s8',
+          unitId: 'unit-08',
+          sentence: 'She is going to study abroad next year.',
+          korean: '내년에 유학 갈 예정이래.',
+          explanation: 'be going to + 동사원형 = 계획된 미래',
+          breakdown: { subject: 'She', verb: 'is going to study', modifier: 'abroad next year' }
+        },
+        {
+          id: 'u8-s9',
+          unitId: 'unit-08',
+          sentence: 'They will arrive at 6 PM.',
+          korean: '오후 6시에 도착할 거야.',
+          explanation: 'will은 확정적 미래 일정에도 사용됩니다.',
+          breakdown: { subject: 'They', verb: 'will arrive', modifier: 'at 6 PM' }
+        },
+        {
+          id: 'u8-s10',
+          unitId: 'unit-08',
+          sentence: 'I\'m not going to eat dinner tonight.',
+          korean: '오늘 저녁은 안 먹을 거야.',
+          explanation: 'be going to 부정: am not going to',
+          breakdown: { subject: 'I', verb: 'am not going to eat', object: 'dinner', modifier: 'tonight' }
+        },
+        {
+          id: 'u8-s11',
+          unitId: 'unit-08',
+          sentence: 'Will you join us for lunch?',
+          korean: '점심 같이 할래?',
+          explanation: 'Will + 주어 + 동사원형? = 제안',
+          breakdown: { subject: 'you', verb: 'Will join', modifier: 'for lunch' }
+        }
+            ],
       quizzes: [
         {
           id: 'u8-q1',
@@ -314,7 +508,35 @@ export const chapter02Data: Chapter = {
           answer: 'am going to',
           explanation: '사전에 미리 계획된 주말 일정을 나타낼 때는 am going to가 가장 적합합니다.'
         }
-      ]
+,
+        {
+          id: 'u8-q2',
+          unitId: 'unit-08',
+          type: 'multiple-choice',
+          question: 'be going to를 써야 하는 경우?',
+          options: ['"내일 비 올 것 같아" (예측)', '"지금 커피 마실래?" (즉석)', '"다음 주 한국 갈 예정" (계획)', '"그녀 내일 올 거야" (확신)'],
+          answer: '"다음 주 한국 갈 예정" (계획)',
+          explanation: 'be going to = 미리 계획된 미래'
+        },
+        {
+          id: 'u8-q3',
+          unitId: 'unit-08',
+          type: 'fill-in',
+          question: '"I _____ (meet) her tomorrow." (will 사용)',
+          options: ['will meet', 'am meeting', 'meet', 'met'],
+          answer: 'will meet',
+          explanation: '미래 약속이므로 will meet입니다.'
+        },
+        {
+          id: 'u8-q4',
+          unitId: 'unit-08',
+          type: 'multiple-choice',
+          question: 'will vs be going to 설명으로 틀린 것?',
+          options: ['will=즉흥, going to=계획', 'will=의지, going to=외부상황', '둘 다 미래', 'will만 부정 가능'],
+          answer: 'will만 부정 가능',
+          explanation: 'be going to도 not going to로 부정됩니다.'
+        }
+            ]
     },
     {
       id: 'unit-09',
@@ -377,7 +599,64 @@ export const chapter02Data: Chapter = {
           explanation: '전화벨이 울렸던 과거의 특정 시점에 한창 자고 있었으므로 과거진행 was sleeping을 씁니다.',
           breakdown: { subject: 'I', verb: 'was sleeping', modifier: 'when the phone rang' }
         }
-      ],
+,
+        {
+          id: 'u9-s5',
+          unitId: 'unit-09',
+          sentence: 'I am reading an interesting book now.',
+          korean: '지금 흥미로운 책 읽는 중이야.',
+          explanation: '현재진행형: be + V-ing = 지금 하는 중',
+          breakdown: { subject: 'I', verb: 'am reading', object: 'an interesting book', modifier: 'now' }
+        },
+        {
+          id: 'u9-s6',
+          unitId: 'unit-09',
+          sentence: 'She is cooking dinner in the kitchen.',
+          korean: '부엌에서 저녁 요리하고 있어.',
+          explanation: '현재진행형으로 동작을 설명합니다.',
+          breakdown: { subject: 'She', verb: 'is cooking', object: 'dinner', modifier: 'in the kitchen' }
+        },
+        {
+          id: 'u9-s7',
+          unitId: 'unit-09',
+          sentence: 'They are playing soccer on the field.',
+          korean: '운동장에서 축구 하고 있어.',
+          explanation: '복수 주어이므로 are 사용',
+          breakdown: { subject: 'They', verb: 'are playing', object: 'soccer', modifier: 'on the field' }
+        },
+        {
+          id: 'u9-s8',
+          unitId: 'unit-09',
+          sentence: 'Why are you crying?',
+          korean: '왜 울고 있어?',
+          explanation: 'be + 주어 + V-ing? = 현재진행 의문문',
+          breakdown: { subject: 'you', verb: 'are crying', modifier: 'Why' }
+        },
+        {
+          id: 'u9-s9',
+          unitId: 'unit-09',
+          sentence: 'He is not watching TV right now.',
+          korean: '지금 TV 안 보고 있어.',
+          explanation: 'be not + V-ing = 현재진행 부정',
+          breakdown: { subject: 'He', verb: 'is not watching', object: 'TV', modifier: 'right now' }
+        },
+        {
+          id: 'u9-s10',
+          unitId: 'unit-09',
+          sentence: 'We are studying for the exam these days.',
+          korean: '요즘試験 준비 하고 있어.',
+          explanation: 'these days와 함께 현재진행형 사용',
+          breakdown: { subject: 'We', verb: 'are studying', modifier: 'for the exam these days' }
+        },
+        {
+          id: 'u9-s11',
+          unitId: 'unit-09',
+          sentence: 'The kids are sleeping upstairs.',
+          korean: '아이들 위층에서 자고 있어.',
+          explanation: '지금 일어나고 있는 일 설명',
+          breakdown: { subject: 'The kids', verb: 'are sleeping', modifier: 'upstairs' }
+        }
+            ],
       quizzes: [
         {
           id: 'u9-q1',
@@ -388,7 +667,35 @@ export const chapter02Data: Chapter = {
           answer: 'is walking',
           explanation: 'Look!을 통해 지금 눈앞에서 진행 중인 동작을 가리키므로 is walking이 정답입니다.'
         }
-      ]
+,
+        {
+          id: 'u9-q2',
+          unitId: 'unit-09',
+          type: 'fill-in',
+          question: '"Look! It _____ (rain) outside."',
+          options: ['is raining', 'rains', 'rained', 'rain'],
+          answer: 'is raining',
+          explanation: 'Look! = 지금 벌어지는 중이므로 is raining'
+        },
+        {
+          id: 'u9-q3',
+          unitId: 'unit-09',
+          type: 'multiple-choice',
+          question: '현재진행형이 아닌 것은?',
+          options: ['I am working now.', 'She cooks every day.', 'They are running.', 'He is sleeping.'],
+          answer: 'She cooks every day.',
+          explanation: '습관적 현재시제는 진행형이 아닙니다.'
+        },
+        {
+          id: 'u9-q4',
+          unitId: 'unit-09',
+          type: 'fill-in',
+          question: '"_____ you _____ (wait) for the bus?"',
+          options: ['Are, waiting', 'Do, wait', 'Are, wait', 'Is, waiting'],
+          answer: 'Are, waiting',
+          explanation: '현재진행 의문: Are you waiting?'
+        }
+            ]
     },
     {
       id: 'unit-10',
@@ -453,7 +760,64 @@ export const chapter02Data: Chapter = {
           explanation: '여권을 잃어버린 결과가 지금 이 순간까지 영향을 미치고 있음을 뜻합니다.',
           breakdown: { subject: 'She', verb: 'has lost', object: 'her passport' }
         }
-      ],
+,
+        {
+          id: 'u10-s5',
+          unitId: 'unit-10',
+          sentence: 'I have lived here for ten years.',
+          korean: '여기 10년째 살고 있어.',
+          explanation: 'have + p.p. = 과거부터 지금까지 (계속)',
+          breakdown: { subject: 'I', verb: 'have lived', modifier: 'here for ten years' }
+        },
+        {
+          id: 'u10-s6',
+          unitId: 'unit-10',
+          sentence: 'She has just finished her homework.',
+          korean: '방금 숙제 끝냈대.',
+          explanation: '현재완료에서 just = 방금',
+          breakdown: { subject: 'She', verb: 'has just finished', object: 'her homework' }
+        },
+        {
+          id: 'u10-s7',
+          unitId: 'unit-10',
+          sentence: 'Have you ever been to America?',
+          korean: '미국 가본 적 있어?',
+          explanation: '현재완료 경험(ever): have + p.p.',
+          breakdown: { subject: 'you', verb: 'Have been', modifier: 'ever to America' }
+        },
+        {
+          id: 'u10-s8',
+          unitId: 'unit-10',
+          sentence: 'They have already eaten lunch.',
+          korean: '이미 점심 먹었대.',
+          explanation: '현재완료에서 already = 이미',
+          breakdown: { subject: 'They', verb: 'have already eaten', object: 'lunch' }
+        },
+        {
+          id: 'u10-s9',
+          unitId: 'unit-10',
+          sentence: 'He has never seen such a sunset.',
+          korean: '그런 일몰 본 적 없어.',
+          explanation: '현재완료 부정(never): has never + p.p.',
+          breakdown: { subject: 'He', verb: 'has never seen', object: 'such a sunset' }
+        },
+        {
+          id: 'u10-s10',
+          unitId: 'unit-10',
+          sentence: 'We have known each other since 2020.',
+          korean: '2020년부터 알고 지냈어.',
+          explanation: '현재완료 계속(since): have + p.p.',
+          breakdown: { subject: 'We', verb: 'have known', object: 'each other', modifier: 'since 2020' }
+        },
+        {
+          id: 'u10-s11',
+          unitId: 'unit-10',
+          sentence: 'I haven\'t met him yet.',
+          korean: '아직 그를 못 만났어.',
+          explanation: '현재완료 부정(yet): haven\'t + p.p.',
+          breakdown: { subject: 'I', verb: 'haven\'t met', object: 'him', modifier: 'yet' }
+        }
+            ],
       quizzes: [
         {
           id: 'u10-q1',
@@ -464,7 +828,35 @@ export const chapter02Data: Chapter = {
           answer: 'has lived',
           explanation: 'since(~이래로 쭉)와 어울려 과거부터 현재까지 이어지는 계속의 의미이므로 has lived가 정답입니다.'
         }
-      ]
+,
+        {
+          id: 'u10-q2',
+          unitId: 'unit-10',
+          type: 'fill-in',
+          question: '"She _____ (live) in Seoul since 2015."',
+          options: ['has lived', 'lived', 'lives', 'is living'],
+          answer: 'has lived',
+          explanation: 'since가 있으므로 현재완료 has lived'
+        },
+        {
+          id: 'u10-q3',
+          unitId: 'unit-10',
+          type: 'multiple-choice',
+          question: '현재완료로 표현 불가한 것?',
+          options: ['"방금 끝냈다"', '"2019년부터 산다"', '"어제 봤다"', '"가본 적 있다"'],
+          answer: '"어제 봤다"',
+          explanation: '어제는 과거시제(watched) 사용'
+        },
+        {
+          id: 'u10-q4',
+          unitId: 'unit-10',
+          type: 'fill-in',
+          question: '"_____ you ever _____ (try) kimchi?"',
+          options: ['Have, tried', 'Did, try', 'Do, try', 'Are, trying'],
+          answer: 'Have, tried',
+          explanation: 'ever 있으면 현재완료: Have you ever tried?'
+        }
+            ]
     }
   ]
 };
