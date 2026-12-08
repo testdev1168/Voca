@@ -119,10 +119,10 @@ export const VocabView: React.FC<VocabViewProps> = ({
   }, [levelFilteredWords, selectedDay]);
 
   // 2. 검색 & 암기상태 필터링
-  // 검색어가 있으면 Day와 무관하게 해당 레벨 전체에서 검색 (초등 800, 중등 1200 등)
+  // 검색어가 있으면 Day/레벨 무관하게 전체 3,000단어에서 검색
   const finalFilteredWords = useMemo(() => {
     const q = searchQuery.toLowerCase().trim();
-    const baseWords = q ? levelFilteredWords : dayFilteredWords;
+    const baseWords = q ? vocabData : dayFilteredWords;
     return baseWords.filter((w) => {
       const matchQuery = !q || w.word.toLowerCase().includes(q) || w.meaning.includes(q);
       const isMem = memorizedIds.includes(w.id);
@@ -130,7 +130,7 @@ export const VocabView: React.FC<VocabViewProps> = ({
       if (filterStatus === 'memorized') return isMem;
       return !isMem;
     });
-  }, [levelFilteredWords, dayFilteredWords, searchQuery, filterStatus, memorizedIds]);
+  }, [dayFilteredWords, searchQuery, filterStatus, memorizedIds]);
 
   // 전체 보기(selectedDay === 0) 또는 검색 중일 때 페이지네이션 적용
   const isSearching = searchQuery.trim().length > 0;
