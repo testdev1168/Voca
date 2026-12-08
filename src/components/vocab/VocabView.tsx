@@ -42,7 +42,7 @@ export const VocabView: React.FC<VocabViewProps> = ({
 }) => {
   const [selectedLevel, setSelectedLevel] = useState<VocabLevel | 'all'>('middle');
   const [viewMode, setViewMode] = useState<'list' | 'grid' | 'card'>('list');
-  const [filterStatus, setFilterStatus] = useState<'all' | 'unmemorized' | 'memorized'>('all');
+  const [filterStatus, setFilterStatus] = useState<'unmemorized' | 'memorized'>('unmemorized');
   const [searchQuery, setSearchQuery] = useState('');
 
   // Day 분할 학습 (0이면 전체)
@@ -119,25 +119,27 @@ export const VocabView: React.FC<VocabViewProps> = ({
   }, [levelFilteredWords, selectedDay]);
 
   // 2. 검색 & 암기상태 필터링
+  // 검색어가 있으면 Day와 무관하게 해당 레벨 전체에서 검색 (초등 800, 중등 1200 등)
   const finalFilteredWords = useMemo(() => {
-    return dayFilteredWords.filter((w) => {
-      const q = searchQuery.toLowerCase().trim();
+    const q = searchQuery.toLowerCase().trim();
+    const baseWords = q ? levelFilteredWords : dayFilteredWords;
+    return baseWords.filter((w) => {
       const matchQuery = !q || w.word.toLowerCase().includes(q) || w.meaning.includes(q);
       const isMem = memorizedIds.includes(w.id);
       if (!matchQuery) return false;
       if (filterStatus === 'memorized') return isMem;
-      if (filterStatus === 'unmemorized') return !isMem;
-      return true;
+      return !isMem;
     });
-  }, [dayFilteredWords, searchQuery, filterStatus, memorizedIds]);
+  }, [levelFilteredWords, dayFilteredWords, searchQuery, filterStatus, memorizedIds]);
 
-  // 전체 보기(selectedDay === 0)일 때의 페이지네이션
+  // 전체 보기(selectedDay === 0) 또는 검색 중일 때 페이지네이션 적용
+  const isSearching = searchQuery.trim().length > 0;
   const totalPages = Math.ceil(finalFilteredWords.length / pageSize) || 1;
   const pagedWords = useMemo(() => {
-    if (selectedDay !== 0) return finalFilteredWords;
+    if (selectedDay !== 0 && !isSearching) return finalFilteredWords;
     const start = (page - 1) * pageSize;
     return finalFilteredWords.slice(start, start + pageSize);
-  }, [finalFilteredWords, page, selectedDay]);
+  }, [finalFilteredWords, page, selectedDay, isSearching]);
 
   // 커리큘럼 등에서 특정 Day로 진입할 때 해당 Day로 이동 (레벨별 총 Day 수로 클램프)
   useEffect(() => {
@@ -418,16 +420,8 @@ export const VocabView: React.FC<VocabViewProps> = ({
 
       {/* FILTER & STUDY CONTROLS TOOLBAR */}
       <div className="bg-white rounded-2xl p-3 sm:p-4 border border-slate-200 shadow-sm flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3 text-xs">
-        {/* Memorization Status Filter */}
+        {/* Memorization Status Filter (미암기/외움만 제공) */}
         <div className="flex items-center gap-1 bg-slate-100 p-1 rounded-xl text-xs font-bold shrink-0 justify-around sm:justify-start">
-          <button
-            onClick={() => setFilterStatus('all')}
-            className={`flex-1 sm:flex-initial px-3 py-1.5 rounded-lg transition-all ${
-              filterStatus === 'all' ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-500 hover:text-slate-800'
-            }`}
-          >
-            전체 ({dayFilteredWords.length})
-          </button>
           <button
             onClick={() => setFilterStatus('unmemorized')}
             className={`flex-1 sm:flex-initial px-3 py-1.5 rounded-lg transition-all ${
@@ -680,8 +674,8 @@ export const VocabView: React.FC<VocabViewProps> = ({
             </div>
           )}
 
-          {/* Full-view Pagination if Day is 0 */}
-          {selectedDay === 0 && (
+          {/* Full-view Pagination if Day is 0 or searching */}
+          {(selectedDay === 0 || isSearching) && (
             <div className="flex items-center justify-center gap-2 pt-3">
               <button
                 onClick={() => setPage((p) => Math.max(1, p - 1))}
