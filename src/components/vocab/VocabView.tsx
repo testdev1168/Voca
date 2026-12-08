@@ -40,9 +40,19 @@ export const VocabView: React.FC<VocabViewProps> = ({
   onAutoPlay,
   onStopAutoPlay,
 }) => {
-  const [selectedLevel, setSelectedLevel] = useState<VocabLevel | 'all'>('middle');
-  const [viewMode, setViewMode] = useState<'list' | 'grid' | 'card'>('list');
-  const [filterStatus, setFilterStatus] = useState<'unmemorized' | 'memorized'>('unmemorized');
+  // UI 상태들을 localStorage에 저장해 앱 전역에서 유지 (다른 뷰 갔다 와도 설정 유지)
+  const loadSaved = <T,>(key: string, fallback: T): T => {
+    try {
+      const saved = localStorage.getItem(key);
+      return saved ? (JSON.parse(saved) as T) : fallback;
+    } catch {
+      return fallback;
+    }
+  };
+
+  const [selectedLevel, setSelectedLevel] = useState<VocabLevel | 'all'>(() => loadSaved('vocab_level', 'middle'));
+  const [viewMode, setViewMode] = useState<'list' | 'grid' | 'card'>(() => loadSaved('vocab_view_mode', 'list'));
+  const [filterStatus, setFilterStatus] = useState<'unmemorized' | 'memorized'>(() => loadSaved('vocab_filter_status', 'unmemorized'));
   const [searchQuery, setSearchQuery] = useState('');
 
   // Day 분할 학습 (0이면 전체)
@@ -50,7 +60,13 @@ export const VocabView: React.FC<VocabViewProps> = ({
   const dayPageSize = 30; // 하루 30개씩 분할
 
   // 가림판 모드: 'none' | 'meaning' (뜻 가리기) | 'word' (단어 가리기)
-  const [hideMode, setHideMode] = useState<'none' | 'meaning' | 'word'>('none');
+  const [hideMode, setHideMode] = useState<'none' | 'meaning' | 'word'>(() => loadSaved('vocab_hide_mode', 'none'));
+
+  // 상태 변경 시 localStorage에 저장
+  useEffect(() => { try { localStorage.setItem('vocab_level', JSON.stringify(selectedLevel)); } catch {} }, [selectedLevel]);
+  useEffect(() => { try { localStorage.setItem('vocab_view_mode', JSON.stringify(viewMode)); } catch {} }, [viewMode]);
+  useEffect(() => { try { localStorage.setItem('vocab_filter_status', JSON.stringify(filterStatus)); } catch {} }, [filterStatus]);
+  useEffect(() => { try { localStorage.setItem('vocab_hide_mode', JSON.stringify(hideMode)); } catch {} }, [hideMode]);
   const [revealedIds, setRevealedIds] = useState<Record<string, boolean>>({});
 
   // 예문 펼침 상태 (ID별)
@@ -231,50 +247,6 @@ export const VocabView: React.FC<VocabViewProps> = ({
             </p>
           </div>
 
-          {/* Mode Switcher */}
-          <div className="flex items-center gap-1 bg-slate-800/80 p-1.5 rounded-2xl border border-slate-700 text-xs font-bold self-start sm:self-auto w-full sm:w-auto justify-between sm:justify-start">
-            <button
-              onClick={() => setViewMode('list')}
-              className={`flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl transition-all whitespace-nowrap ${
-                viewMode === 'list'
-                  ? 'bg-indigo-600 text-white shadow-md'
-                  : 'text-slate-300 hover:text-white'
-              }`}
-              title="한눈에 훑어보는 1열 암기 리스트"
-            >
-              <List className="w-4 h-4" />
-              <span className="hidden xs:inline sm:inline">암기 리스트</span>
-              <span className="xs:hidden sm:hidden">리스트</span>
-            </button>
-            <button
-              onClick={() => setViewMode('grid')}
-              className={`flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl transition-all whitespace-nowrap ${
-                viewMode === 'grid'
-                  ? 'bg-indigo-600 text-white shadow-md'
-                  : 'text-slate-300 hover:text-white'
-              }`}
-              title="예문 중심 카드 그리드"
-            >
-              <LayoutGrid className="w-4 h-4" />
-              <span>카드</span>
-            </button>
-            <button
-              onClick={() => {
-                setViewMode('card');
-                setIsCardFlipped(false);
-              }}
-              className={`flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl transition-all whitespace-nowrap ${
-                viewMode === 'card'
-                  ? 'bg-indigo-600 text-white shadow-md'
-                  : 'text-slate-300 hover:text-white'
-              }`}
-              title="플래시카드 암기 테스트"
-            >
-              <Layers className="w-4 h-4" />
-              <span className="hidden xs:inline sm:inline">플래시카드</span>
-              <span className="xs:hidden sm:hidden">카드</span>
-            </button>
-          </div>
         </div>
 
         {/* Level Tabs Switcher (모바일에서 가로 스크롤 가능하도록 터치 최적화) */}
@@ -439,6 +411,43 @@ export const VocabView: React.FC<VocabViewProps> = ({
             }`}
           >
             외움 ({dayMemorizedCount})
+          </button>
+        </div>
+
+        {/* View Mode Switcher (단어 목록 바로 위에서 선택) */}
+        <div className="flex items-center gap-1 bg-slate-100 p-1 rounded-xl text-xs font-bold shrink-0">
+          <button
+            onClick={() => setViewMode('list')}
+            className={`flex items-center gap-1 px-3 py-1.5 rounded-lg transition-all ${
+              viewMode === 'list' ? 'bg-white text-indigo-700 shadow-sm' : 'text-slate-500 hover:text-slate-800'
+            }`}
+            title="한눈에 훑어보는 1열 암기 리스트"
+          >
+            <List className="w-3.5 h-3.5" />
+            <span>리스트</span>
+          </button>
+          <button
+            onClick={() => setViewMode('grid')}
+            className={`flex items-center gap-1 px-3 py-1.5 rounded-lg transition-all ${
+              viewMode === 'grid' ? 'bg-white text-indigo-700 shadow-sm' : 'text-slate-500 hover:text-slate-800'
+            }`}
+            title="예문 중심 카드 그리드"
+          >
+            <LayoutGrid className="w-3.5 h-3.5" />
+            <span>카드</span>
+          </button>
+          <button
+            onClick={() => {
+              setViewMode('card');
+              setIsCardFlipped(false);
+            }}
+            className={`flex items-center gap-1 px-3 py-1.5 rounded-lg transition-all ${
+              viewMode === 'card' ? 'bg-white text-indigo-700 shadow-sm' : 'text-slate-500 hover:text-slate-800'
+            }`}
+            title="플래시카드 암기 테스트"
+          >
+            <Layers className="w-3.5 h-3.5" />
+            <span>플래시</span>
           </button>
         </div>
 
