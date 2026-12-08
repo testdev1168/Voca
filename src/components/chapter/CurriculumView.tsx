@@ -239,13 +239,13 @@ export const CurriculumView: React.FC<CurriculumViewProps> = ({
                 </p>
               </div>
 
-              {/* Action Buttons Row */}
-              <div className="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
-                <span className="text-[11px] font-semibold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded-md">
+              {/* Action Buttons Row (모바일에서는 세로 배치) */}
+              <div className="mt-4 pt-3 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs">
+                <span className="text-[11px] font-semibold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded-md self-start">
                   {day.goalSummary}
                 </span>
 
-                <div className="flex items-center gap-2">
+                <div className="flex items-center justify-between sm:justify-end gap-2">
                   <button
                     onClick={(e) => {
                       e.stopPropagation();

@@ -424,6 +424,11 @@ export const VocabView: React.FC<VocabViewProps> = ({
             </button>
           )}
         </div>
+        {isSearching && (
+          <div className="text-[11px] font-bold text-indigo-600 px-1">
+            검색 결과: {finalFilteredWords.length}개 / 전체 {vocabData.length}개
+          </div>
+        )}
 
         {/* 2줄: 필터/뷰모드/가림/액션 */}
         <div className="flex flex-wrap items-center justify-between gap-2">

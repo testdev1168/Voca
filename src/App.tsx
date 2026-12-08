@@ -289,6 +289,8 @@ export const App: React.FC = () => {
         onRateChange={setRate}
         isDark={isDark}
         onToggleDark={() => setIsDark((v) => !v)}
+        onResumeStudy={lastStudyLabel ? () => goToUnit(lastStudyLabel.chapterId, lastStudyLabel.unitId) : undefined}
+        resumeLabel={lastStudyLabel?.label}
       />
 
       <main className="flex-1 max-w-7xl w-full mx-auto px-3.5 sm:px-6 py-4 sm:py-6">

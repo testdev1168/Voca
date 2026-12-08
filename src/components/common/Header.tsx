@@ -1,5 +1,5 @@
 import React from 'react';
-import { BookOpen, Star, Volume2, GraduationCap, Compass, Sparkles, Sun, Moon } from 'lucide-react';
+import { BookOpen, Star, Volume2, GraduationCap, Compass, Sparkles, Sun, Moon, Play } from 'lucide-react';
 
 interface HeaderProps {
   currentView: 'study' | 'bookmarks' | 'overview' | 'vocab' | 'curriculum';
@@ -11,6 +11,8 @@ interface HeaderProps {
   onRateChange: (rate: number) => void;
   isDark: boolean;
   onToggleDark: () => void;
+  onResumeStudy?: () => void;
+  resumeLabel?: string | null;
 }
 
 export const Header: React.FC<HeaderProps> = ({
@@ -23,6 +25,8 @@ export const Header: React.FC<HeaderProps> = ({
   onRateChange,
   isDark,
   onToggleDark,
+  onResumeStudy,
+  resumeLabel,
 }) => {
   const progressPercent = totalSentences > 0 
     ? Math.round((completedCount / totalSentences) * 100) 
@@ -118,6 +122,16 @@ export const Header: React.FC<HeaderProps> = ({
 
         {/* TTS Speed & Progress Control (모바일에서는 다크모드+진행률만, 속도는 숨김) */}
         <div className="flex items-center gap-1.5 sm:gap-3">
+          {onResumeStudy && resumeLabel && currentView !== 'study' && (
+            <button
+              onClick={onResumeStudy}
+              className="flex items-center gap-1 px-2 sm:px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-[11px] sm:text-xs font-bold transition-colors shadow-sm shrink-0"
+              title={`${resumeLabel} 이어서 학습하기`}
+            >
+              <Play className="w-3 h-3 fill-white" />
+              <span className="hidden sm:inline">이어서 학습</span>
+            </button>
+          )}
           <button
             onClick={onToggleDark}
             className="p-1.5 sm:p-2 rounded-xl bg-slate-100/80 border border-slate-200/80 text-slate-500 hover:text-slate-800 transition-colors shrink-0"
