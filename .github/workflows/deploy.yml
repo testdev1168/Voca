@@ -31,7 +31,7 @@ jobs:
 
       # GitHub Pages는 /저장소이름/ 경로로 서비스되므로 base를 그에 맞게 지정
       - name: Build
-        run: npm run build -- --base=/voca/
+        run: npm run build -- --base=/Voca/
 
       - uses: actions/upload-pages-artifact@v3
         with:
