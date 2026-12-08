@@ -29,9 +29,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      # GitHub Pages는 /저장소이름/ 경로로 서비스되므로 base를 그에 맞게 지정
+      # GITHUB_ACTIONS 환경변수가 자동 설정되어 vite.config.ts에서 base=/Voca/로 빌드됨
       - name: Build
-        run: npm run build -- --base=/Voca/
+        run: npm run build
 
       - uses: actions/upload-pages-artifact@v3
         with:

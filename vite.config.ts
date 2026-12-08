@@ -2,15 +2,20 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
+// GitHub Pages 배포 시(/Voca/ 하위 서비스)에는 base를 /Voca/로, 로컬/file://에서는 ./로
+// GITHUB_ACTIONS 환경변수는 Actions에서 자동 설정됨
+const isPages = process.env.GITHUB_ACTIONS === 'true';
+const base = isPages ? '/Voca/' : './';
+
 // https://vite.dev/config/
 export default defineConfig({
-  // 상대 경로로 빌드해 file://로 직접 열어도 assets를 찾을 수 있게 함
-  // GitHub Pages 배포 시에는 Actions에서 --base=/Voca/ 로 오버라이드됨
-  base: './',
+  base,
   plugins: [
     react(),
     VitePWA({
       registerType: 'autoUpdate',
+      // PWA 플러그인에도 base를 알려 manifest의 scope/start_url이 일치하게 함
+      base,
       includeAssets: ['icon.svg', 'icon-192.png', 'icon-512.png'],
       manifest: {
         name: '초보자 영어 완전정복 | 보카그래머',
@@ -19,8 +24,8 @@ export default defineConfig({
         theme_color: '#4f46e5',
         background_color: '#f8fafc',
         display: 'standalone',
-        scope: '/',
-        start_url: '/',
+        scope: base,
+        start_url: base,
         orientation: 'portrait',
         icons: [
           {
