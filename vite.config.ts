@@ -4,6 +4,9 @@ import { VitePWA } from 'vite-plugin-pwa';
 
 // https://vite.dev/config/
 export default defineConfig({
+  // 상대 경로로 빌드해 file://로 직접 열어도 assets를 찾을 수 있게 함
+  // GitHub Pages 배포 시에는 Actions에서 --base=/Voca/ 로 오버라이드됨
+  base: './',
   plugins: [
     react(),
     VitePWA({

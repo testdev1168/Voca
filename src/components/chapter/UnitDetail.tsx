@@ -104,7 +104,7 @@ export const UnitDetail: React.FC<UnitDetailProps> = ({ unit }) => {
             onClick={() => setShowMindsetTip(!showMindsetTip)}
             className="text-xs font-bold text-amber-800 hover:text-amber-950 flex items-center gap-1"
           >
-            <span>{showMindsetTip ? '접기' : '비결 보기'}</span>
+            <span className="whitespace-nowrap">{showMindsetTip ? '접기' : '비결 보기'}</span>
             {showMindsetTip ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
           </button>
         </div>

@@ -314,12 +314,12 @@ export const App: React.FC = () => {
                     {isAutoPlaying ? (
                       <>
                         <Pause className="w-3.5 h-3.5" />
-                        <span>쉐도잉 정지 ({autoPlayIndex + 1}/{currentUnit.sentences.length})</span>
+                        <span className="whitespace-nowrap">쉐도잉 정지 ({autoPlayIndex + 1}/{currentUnit.sentences.length})</span>
                       </>
                     ) : (
                       <>
                         <Headphones className="w-3.5 h-3.5 text-indigo-600" />
-                        <span>유닛 전체 연속 낭독 (쉐도잉 모드)</span>
+                        <span className="whitespace-nowrap">유닛 전체 연속 낭독 (쉐도잉 모드)</span>
                       </>
                     )}
                   </button>

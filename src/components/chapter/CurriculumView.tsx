@@ -93,8 +93,8 @@ export const CurriculumView: React.FC<CurriculumViewProps> = ({
       <div className="bg-gradient-to-r from-slate-900 via-indigo-950 to-blue-900 rounded-3xl p-6 sm:p-7 text-white shadow-xl">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
-            <div className="flex items-center gap-2">
-              <span className="px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/30 text-xs font-bold uppercase tracking-wider flex items-center gap-1">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/30 text-xs font-bold uppercase tracking-wider flex items-center gap-1 whitespace-nowrap">
                 <Flame className="w-3.5 h-3.5 text-amber-400" />
                 나만의 맞춤 학습 로드맵
               </span>
@@ -114,7 +114,7 @@ export const CurriculumView: React.FC<CurriculumViewProps> = ({
           <div className="flex items-center gap-1.5 bg-slate-800/80 p-1.5 rounded-2xl border border-slate-700 text-xs font-bold">
             <button
               onClick={() => setActivePlanId('2weeks')}
-              className={`px-3 py-2 rounded-xl transition-all ${
+              className={`px-3 py-2 rounded-xl transition-all whitespace-nowrap ${
                 activePlanId === '2weeks'
                   ? 'bg-rose-600 text-white shadow-md'
                   : 'text-slate-300 hover:text-white'
@@ -124,7 +124,7 @@ export const CurriculumView: React.FC<CurriculumViewProps> = ({
             </button>
             <button
               onClick={() => setActivePlanId('4weeks')}
-              className={`px-3.5 py-2 rounded-xl transition-all ${
+              className={`px-3.5 py-2 rounded-xl transition-all whitespace-nowrap ${
                 activePlanId === '4weeks'
                   ? 'bg-indigo-600 text-white shadow-md'
                   : 'text-slate-300 hover:text-white'
@@ -134,7 +134,7 @@ export const CurriculumView: React.FC<CurriculumViewProps> = ({
             </button>
             <button
               onClick={() => setActivePlanId('8weeks')}
-              className={`px-3 py-2 rounded-xl transition-all ${
+              className={`px-3 py-2 rounded-xl transition-all whitespace-nowrap ${
                 activePlanId === '8weeks'
                   ? 'bg-emerald-600 text-white shadow-md'
                   : 'text-slate-300 hover:text-white'
@@ -255,7 +255,7 @@ export const CurriculumView: React.FC<CurriculumViewProps> = ({
                   >
                     <span>단어 Day {day.vocabDay}</span>
                   </button>
-                  <span className="text-indigo-600 font-bold flex items-center gap-0.5">
+                  <span className="text-indigo-600 font-bold flex items-center gap-0.5 whitespace-nowrap">
                     <span>학습 시작</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </span>

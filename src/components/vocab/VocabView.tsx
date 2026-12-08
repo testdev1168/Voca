@@ -233,7 +233,7 @@ export const VocabView: React.FC<VocabViewProps> = ({
           <div className="flex items-center gap-1 bg-slate-800/80 p-1.5 rounded-2xl border border-slate-700 text-xs font-bold self-start sm:self-auto w-full sm:w-auto justify-between sm:justify-start">
             <button
               onClick={() => setViewMode('list')}
-              className={`flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl transition-all ${
+              className={`flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl transition-all whitespace-nowrap ${
                 viewMode === 'list'
                   ? 'bg-indigo-600 text-white shadow-md'
                   : 'text-slate-300 hover:text-white'
@@ -245,7 +245,7 @@ export const VocabView: React.FC<VocabViewProps> = ({
             </button>
             <button
               onClick={() => setViewMode('grid')}
-              className={`flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl transition-all ${
+              className={`flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl transition-all whitespace-nowrap ${
                 viewMode === 'grid'
                   ? 'bg-indigo-600 text-white shadow-md'
                   : 'text-slate-300 hover:text-white'
@@ -260,7 +260,7 @@ export const VocabView: React.FC<VocabViewProps> = ({
                 setViewMode('card');
                 setIsCardFlipped(false);
               }}
-              className={`flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl transition-all ${
+              className={`flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl transition-all whitespace-nowrap ${
                 viewMode === 'card'
                   ? 'bg-indigo-600 text-white shadow-md'
                   : 'text-slate-300 hover:text-white'
@@ -355,7 +355,7 @@ export const VocabView: React.FC<VocabViewProps> = ({
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-2">
             <Calendar className="w-4 h-4 text-indigo-600" />
-            <span className="text-xs font-bold text-slate-700">학습 단위(Day):</span>
+            <span className="text-xs font-bold text-slate-700 whitespace-nowrap">학습 단위(Day):</span>
             <select
               value={selectedDay}
               onChange={(e) => {

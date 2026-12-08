@@ -192,7 +192,7 @@ export const SentenceCard: React.FC<SentenceCardProps> = ({
             }`}
           >
             <CheckCircle2 className="w-3.5 h-3.5" />
-            <span>{isCompleted ? '학습 완료' : '미완료'}</span>
+            <span className="whitespace-nowrap">{isCompleted ? '학습 완료' : '미완료'}</span>
           </button>
 
           {/* 직독직해(성분 끊어읽기) 스위치 */}
@@ -207,7 +207,7 @@ export const SentenceCard: React.FC<SentenceCardProps> = ({
               title="주어(S), 동사(V), 목적어(O) 구조를 색상과 슬래시(/)로 분해합니다"
             >
               <Split className="w-3 h-3" />
-              <span>{showStructureHighlight ? '끊어읽기 켜짐' : '직독직해 분석'}</span>
+              <span className="whitespace-nowrap">{showStructureHighlight ? '끊어읽기 켜짐' : '직독직해 분석'}</span>
             </button>
           )}
 

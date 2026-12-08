@@ -2,6 +2,13 @@
 @tailwind components;
 @tailwind utilities;
 
+html,
+body {
+  /* 핀치 줌만 비활성화하고 스크롤은 유지 (줌 시 fixed 하단 메뉴 어긋남 방지) */
+  touch-action: pan-x pan-y;
+  overscroll-behavior: none;
+}
+
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;

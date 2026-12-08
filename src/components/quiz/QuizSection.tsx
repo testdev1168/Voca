@@ -63,7 +63,7 @@ export const QuizSection: React.FC<QuizCardProps> = ({ quizzes, onCompleteQuiz, 
         {submittedCount > 0 && (
           <div className="shrink-0 text-right">
             <span
-              className={`inline-block px-3 py-1.5 rounded-full text-xs font-black border ${
+              className={`inline-block px-3 py-1.5 rounded-full text-xs font-black border whitespace-nowrap ${
                 correctCount === quizzes.length
                   ? 'bg-emerald-950/60 text-emerald-300 border-emerald-700/50'
                   : 'bg-indigo-950/60 text-indigo-300 border-indigo-800/40'

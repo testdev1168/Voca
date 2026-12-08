@@ -56,7 +56,7 @@ export const BookmarksView: React.FC<BookmarksViewProps> = ({
         <div className="mt-3 flex items-center gap-1.5 bg-white/70 p-1 rounded-2xl border border-amber-200/70 text-xs font-bold w-full sm:w-auto sm:inline-flex">
           <button
             onClick={() => setTab('bookmarks')}
-            className={`flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl transition-all ${
+            className={`flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl transition-all whitespace-nowrap ${
               tab === 'bookmarks'
                 ? 'bg-amber-500 text-white shadow-sm'
                 : 'text-amber-800/70 hover:text-amber-900'
@@ -70,7 +70,7 @@ export const BookmarksView: React.FC<BookmarksViewProps> = ({
           </button>
           <button
             onClick={() => setTab('wrongs')}
-            className={`flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl transition-all ${
+            className={`flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl transition-all whitespace-nowrap ${
               tab === 'wrongs'
                 ? 'bg-rose-500 text-white shadow-sm'
                 : 'text-rose-800/70 hover:text-rose-900'
@@ -109,12 +109,12 @@ export const BookmarksView: React.FC<BookmarksViewProps> = ({
                   {isAutoPlaying ? (
                     <>
                       <Pause className="w-3.5 h-3.5" />
-                      <span>모아듣기 정지 ({autoPlayIndex + 1}/{bookmarkedSentences.length})</span>
+                      <span className="whitespace-nowrap">모아듣기 정지 ({autoPlayIndex + 1}/{bookmarkedSentences.length})</span>
                     </>
                   ) : (
                     <>
                       <Headphones className="w-3.5 h-3.5" />
-                      <span>북마크 전체 연속 낭독 (모아듣기)</span>
+                      <span className="whitespace-nowrap">북마크 전체 연속 낭독 (모아듣기)</span>
                     </>
                   )}
                 </button>
