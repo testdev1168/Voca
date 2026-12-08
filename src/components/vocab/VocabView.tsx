@@ -392,146 +392,159 @@ export const VocabView: React.FC<VocabViewProps> = ({
         )}
       </div>
 
-      {/* FILTER & STUDY CONTROLS TOOLBAR */}
-      <div className="bg-white rounded-2xl p-3 sm:p-4 border border-slate-200 shadow-sm flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3 text-xs">
-        {/* Memorization Status Filter (미암기/외움만 제공) */}
-        <div className="flex items-center gap-1 bg-slate-100 p-1 rounded-xl text-xs font-bold shrink-0 justify-around sm:justify-start">
-          <button
-            onClick={() => setFilterStatus('unmemorized')}
-            className={`flex-1 sm:flex-initial px-3 py-1.5 rounded-lg transition-all ${
-              filterStatus === 'unmemorized' ? 'bg-white text-amber-600 shadow-sm' : 'text-slate-500 hover:text-slate-800'
-            }`}
-          >
-            미암기 ({dayFilteredWords.length - dayMemorizedCount})
-          </button>
-          <button
-            onClick={() => setFilterStatus('memorized')}
-            className={`flex-1 sm:flex-initial px-3 py-1.5 rounded-lg transition-all ${
-              filterStatus === 'memorized' ? 'bg-white text-emerald-600 shadow-sm' : 'text-slate-500 hover:text-slate-800'
-            }`}
-          >
-            외움 ({dayMemorizedCount})
-          </button>
-        </div>
-
-        {/* View Mode Switcher (단어 목록 바로 위에서 선택) */}
-        <div className="flex items-center gap-1 bg-slate-100 p-1 rounded-xl text-xs font-bold shrink-0">
-          <button
-            onClick={() => setViewMode('list')}
-            className={`flex items-center gap-1 px-3 py-1.5 rounded-lg transition-all ${
-              viewMode === 'list' ? 'bg-white text-indigo-700 shadow-sm' : 'text-slate-500 hover:text-slate-800'
-            }`}
-            title="한눈에 훑어보는 1열 암기 리스트"
-          >
-            <List className="w-3.5 h-3.5" />
-            <span>리스트</span>
-          </button>
-          <button
-            onClick={() => setViewMode('grid')}
-            className={`flex items-center gap-1 px-3 py-1.5 rounded-lg transition-all ${
-              viewMode === 'grid' ? 'bg-white text-indigo-700 shadow-sm' : 'text-slate-500 hover:text-slate-800'
-            }`}
-            title="예문 중심 카드 그리드"
-          >
-            <LayoutGrid className="w-3.5 h-3.5" />
-            <span>카드</span>
-          </button>
-          <button
-            onClick={() => {
-              setViewMode('card');
-              setIsCardFlipped(false);
+      {/* FILTER & STUDY CONTROLS TOOLBAR (검색창을 독립된 윗줄로 분리) */}
+      <div className="bg-white rounded-2xl p-3 sm:p-4 border border-slate-200 shadow-sm space-y-2.5 text-xs">
+        {/* 1줄: 검색창 전체 너비 */}
+        <div className="relative w-full">
+          <Search className="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400" />
+          <input
+            type="text"
+            placeholder="전체 3,000단어에서 검색 (단어 또는 뜻)..."
+            value={searchQuery}
+            onChange={(e) => {
+              setSearchQuery(e.target.value);
+              setPage(1);
+              setCardIndex(0);
             }}
-            className={`flex items-center gap-1 px-3 py-1.5 rounded-lg transition-all ${
-              viewMode === 'card' ? 'bg-white text-indigo-700 shadow-sm' : 'text-slate-500 hover:text-slate-800'
-            }`}
-            title="플래시카드 암기 테스트"
-          >
-            <Layers className="w-3.5 h-3.5" />
-            <span>플래시</span>
-          </button>
+            className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium focus:outline-none focus:border-indigo-500 focus:bg-white transition-colors"
+          />
+          {searchQuery && (
+            <button
+              onClick={() => { setSearchQuery(''); setPage(1); setCardIndex(0); }}
+              className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 text-xs font-bold"
+            >
+              지우기
+            </button>
+          )}
         </div>
 
-        {/* Search & Blind Masking Controls */}
-        <div className="flex flex-wrap items-center gap-2 flex-grow sm:flex-grow-0 w-full sm:w-auto">
-          <div className="relative flex-grow sm:w-56 w-full min-w-0">
-            <Search className="w-3.5 h-3.5 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
-            <input
-              type="text"
-              placeholder="단어 또는 뜻 검색..."
-              value={searchQuery}
-              onChange={(e) => {
-                setSearchQuery(e.target.value);
-                setPage(1);
-                setCardIndex(0);
-              }}
-              className="w-full pl-9 pr-3 py-1.5 rounded-xl bg-slate-50 border border-slate-200 text-xs font-medium focus:outline-none focus:border-indigo-500"
-            />
+        {/* 2줄: 필터/뷰모드/가림/액션 */}
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex flex-wrap items-center gap-2">
+            {/* Memorization Status Filter (미암기/외움) */}
+            <div className="flex items-center gap-1 bg-slate-100 p-1 rounded-xl text-xs font-bold">
+              <button
+                onClick={() => setFilterStatus('unmemorized')}
+                className={`px-3 py-1.5 rounded-lg transition-all ${
+                  filterStatus === 'unmemorized' ? 'bg-white text-amber-600 shadow-sm' : 'text-slate-500 hover:text-slate-800'
+                }`}
+              >
+                미암기 ({dayFilteredWords.length - dayMemorizedCount})
+              </button>
+              <button
+                onClick={() => setFilterStatus('memorized')}
+                className={`px-3 py-1.5 rounded-lg transition-all ${
+                  filterStatus === 'memorized' ? 'bg-white text-emerald-600 shadow-sm' : 'text-slate-500 hover:text-slate-800'
+                }`}
+              >
+                외움 ({dayMemorizedCount})
+              </button>
+            </div>
+
+            {/* View Mode Switcher */}
+            <div className="flex items-center gap-1 bg-slate-100 p-1 rounded-xl text-xs font-bold">
+              <button
+                onClick={() => setViewMode('list')}
+                className={`flex items-center gap-1 px-2.5 py-1.5 rounded-lg transition-all ${
+                  viewMode === 'list' ? 'bg-white text-indigo-700 shadow-sm' : 'text-slate-500 hover:text-slate-800'
+                }`}
+                title="한눈에 훑어보는 1열 암기 리스트"
+              >
+                <List className="w-3.5 h-3.5" />
+                <span>리스트</span>
+              </button>
+              <button
+                onClick={() => setViewMode('grid')}
+                className={`flex items-center gap-1 px-2.5 py-1.5 rounded-lg transition-all ${
+                  viewMode === 'grid' ? 'bg-white text-indigo-700 shadow-sm' : 'text-slate-500 hover:text-slate-800'
+                }`}
+                title="예문 중심 카드 그리드"
+              >
+                <LayoutGrid className="w-3.5 h-3.5" />
+                <span>카드</span>
+              </button>
+              <button
+                onClick={() => {
+                  setViewMode('card');
+                  setIsCardFlipped(false);
+                }}
+                className={`flex items-center gap-1 px-2.5 py-1.5 rounded-lg transition-all ${
+                  viewMode === 'card' ? 'bg-white text-indigo-700 shadow-sm' : 'text-slate-500 hover:text-slate-800'
+                }`}
+                title="플래시카드 암기 테스트"
+              >
+                <Layers className="w-3.5 h-3.5" />
+                <span>플래시</span>
+              </button>
+            </div>
           </div>
 
-          {/* Smart Blind Masking Toggle */}
-          <div className="flex items-center gap-1 bg-slate-100 p-1 rounded-xl text-xs font-bold shrink-0">
-            <button
-              onClick={() => setHideMode('none')}
-              className={`px-2 py-1 rounded-lg transition-all ${
-                hideMode === 'none' ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-500'
-              }`}
-              title="모두 표시"
-            >
-              기본
-            </button>
-            <button
-              onClick={() => setHideMode('meaning')}
-              className={`flex items-center gap-1 px-2 py-1 rounded-lg transition-all ${
-                hideMode === 'meaning' ? 'bg-amber-500 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900'
-              }`}
-              title="한글 뜻을 블러 처리하여 능동적으로 회상합니다"
-            >
-              <EyeOff className="w-3 h-3" />
-              <span>뜻 가림</span>
-            </button>
-            <button
-              onClick={() => setHideMode('word')}
-              className={`flex items-center gap-1 px-2 py-1 rounded-lg transition-all ${
-                hideMode === 'word' ? 'bg-indigo-600 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900'
-              }`}
-              title="영단어를 블러 처리하여 뜻을 보고 스펠링을 회상합니다"
-            >
-              <EyeOff className="w-3 h-3" />
-              <span>단어 가림</span>
-            </button>
+          <div className="flex flex-wrap items-center gap-2">
+            {/* Smart Blind Masking Toggle */}
+            <div className="flex items-center gap-1 bg-slate-100 p-1 rounded-xl text-xs font-bold">
+              <button
+                onClick={() => setHideMode('none')}
+                className={`px-2 py-1 rounded-lg transition-all ${
+                  hideMode === 'none' ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-500'
+                }`}
+                title="모두 표시"
+              >
+                기본
+              </button>
+              <button
+                onClick={() => setHideMode('meaning')}
+                className={`flex items-center gap-1 px-2 py-1 rounded-lg transition-all ${
+                  hideMode === 'meaning' ? 'bg-amber-500 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900'
+                }`}
+                title="한글 뜻을 블러 처리하여 능동적으로 회상합니다"
+              >
+                <EyeOff className="w-3 h-3" />
+                <span>뜻 가림</span>
+              </button>
+              <button
+                onClick={() => setHideMode('word')}
+                className={`flex items-center gap-1 px-2 py-1 rounded-lg transition-all ${
+                  hideMode === 'word' ? 'bg-indigo-600 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900'
+                }`}
+                title="영단어를 블러 처리하여 뜻을 보고 스펠링을 회상합니다"
+              >
+                <EyeOff className="w-3 h-3" />
+                <span>단어 가림</span>
+              </button>
+            </div>
+
+            {/* Day/필터 전체 단어 연속 낭독 */}
+            {finalFilteredWords.length > 0 && (
+              <button
+                onClick={handleToggleAutoPlay}
+                className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-bold border transition-all ${
+                  isAutoPlaying
+                    ? 'bg-rose-600 text-white border-rose-600 animate-pulse shadow-sm'
+                    : 'bg-indigo-50 text-indigo-700 border-indigo-200 hover:bg-indigo-100'
+                }`}
+                title="현재 보이는 단어 목록을 원어민 발음으로 연속 재생합니다 (1.8초 간격)"
+              >
+                {isAutoPlaying ? <Pause className="w-3.5 h-3.5" /> : <Headphones className="w-3.5 h-3.5" />}
+                <span>
+                  {isAutoPlaying ? `정지 (${autoPlayIndex + 1}/${finalFilteredWords.length})` : '전체 낭독'}
+                </span>
+              </button>
+            )}
+
+            {/* Expand/Collapse All Sentences (in List Mode) */}
+            {viewMode === 'list' && (
+              <button
+                onClick={() => setExpandAllSentences(!expandAllSentences)}
+                className={`px-2.5 py-1.5 rounded-xl text-xs font-bold border transition-all ${
+                  expandAllSentences
+                    ? 'bg-slate-800 text-white border-slate-800'
+                    : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
+                }`}
+              >
+                {expandAllSentences ? '예문 접기' : '예문 펼침'}
+              </button>
+            )}
           </div>
-
-          {/* Day/필터 전체 단어 연속 낭독 */}
-          {finalFilteredWords.length > 0 && (
-            <button
-              onClick={handleToggleAutoPlay}
-              className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-bold border transition-all shrink-0 ${
-                isAutoPlaying
-                  ? 'bg-rose-600 text-white border-rose-600 animate-pulse shadow-sm'
-                  : 'bg-indigo-50 text-indigo-700 border-indigo-200 hover:bg-indigo-100'
-              }`}
-              title="현재 보이는 단어 목록을 원어민 발음으로 연속 재생합니다 (1.8초 간격)"
-            >
-              {isAutoPlaying ? <Pause className="w-3.5 h-3.5" /> : <Headphones className="w-3.5 h-3.5" />}
-              <span>
-                {isAutoPlaying ? `정지 (${autoPlayIndex + 1}/${finalFilteredWords.length})` : '전체 낭독'}
-              </span>
-            </button>
-          )}
-
-          {/* Expand/Collapse All Sentences (in List Mode) */}
-          {viewMode === 'list' && (
-            <button
-              onClick={() => setExpandAllSentences(!expandAllSentences)}
-              className={`px-2.5 py-1.5 rounded-xl text-xs font-bold border transition-all shrink-0 ${
-                expandAllSentences
-                  ? 'bg-slate-800 text-white border-slate-800'
-                  : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
-              }`}
-            >
-              {expandAllSentences ? '예문 접기' : '예문 펼침'}
-            </button>
-          )}
         </div>
       </div>
 
