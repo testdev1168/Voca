@@ -12,3 +12,17 @@
   - `file://`로 직접 열면 앱 화면은 뜨지만, PWA service worker(`registerSW.js`)는 file:// 프로토콜에서 동작하지 않아 오프라인 캐시 기능은 제한된다.
   - 완전한 동작(PWA 포함)을 확인하려면 로컬 서버로 실행: `cd dist && python3 -m http.server 8080` 후 `http://localhost:8080` 접속.
   - 이 환경 터미널에서는 `LD_LIBRARY_PATH`에 VS Code 확장 경로가 섞여 있어 node 실행이 깨지므로, 빌드 시 `env -u LD_LIBRARY_PATH npm run build` 형태로 실행해야 한다.
+
+## 2025-12-08: GitHub Pages 배포 설정 완료
+
+- **무엇을 했는가:** `Voca-main`을 git 저장소로 초기화해 커밋하고, GitHub Actions 워크플로우(`.github/workflows/deploy.yml`)를 추가했다. main 브랜치 푸시 시 자동으로 빌드 후 GitHub Pages에 배포된다.
+
+- **왜 이렇게 했는가:** GitHub App 커넥터로는 저장소 생성 권한이 없어(403), 사용자가 GitHub.com에서 직접 `voca-grammer` 공개 저장소를 만든 뒤 로컬에서 푸시하는 방식을 택했다. 배포는 정적 호스팅(GitHub Pages) + Actions 자동 빌드 조합이 가장簡단하다.
+
+- **비전공자용 쉬운 설명:** GitHub Pages는 "무료 웹사이트 호스팅 서비스"다. Actions는 "코드를 올리면 자동으로 대신 빌드해서 그 웹사이트에 올려주는 로봇"이다. `vite build --base=/voca-grammer/`로 빌드해 `/voca-grammer/` 하위 경로에서도 앱이 정상 작동하게 했다.
+
+- **다음 단계 / 남은 확인 사항:**
+  1. GitHub.com에서 `voca-grammer` 공개 저장소 생성 (README 없이)
+  2. 로컬에서 원격 연결 및 푸시: `git remote add origin https://github.com/<계정>/voca-grammer.git && git push -u origin main`
+  3. 저장소 Settings → Pages → Source를 "GitHub Actions"로 선택
+  4. Actions 탭에서 배포 완료 확인 후 `https://<계정>.github.io/voca-grammer/` 접속
