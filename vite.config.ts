@@ -18,6 +18,7 @@ export default defineConfig({
       base,
       includeAssets: ['icon.svg', 'icon-192.png', 'icon-512.png'],
       manifest: {
+        id: base,
         name: '초보자 영어 완전정복 | 보카그래머',
         short_name: '보카그래머',
         description: '문법 14챕터 50유닛 · 필수 어휘 3,000단어 영어 학습 앱',
@@ -32,12 +33,19 @@ export default defineConfig({
             src: 'icon-192.png',
             sizes: '192x192',
             type: 'image/png',
+            purpose: 'any',
           },
           {
             src: 'icon-512.png',
             sizes: '512x512',
             type: 'image/png',
-            purpose: 'any maskable',
+            purpose: 'any',
+          },
+          {
+            src: 'icon-512.png',
+            sizes: '512x512',
+            type: 'image/png',
+            purpose: 'maskable',
           },
         ],
       },
