@@ -243,7 +243,8 @@ export const VocabView: React.FC<VocabViewProps> = ({
               title="한눈에 훑어보는 1열 암기 리스트"
             >
               <List className="w-4 h-4" />
-              <span>암기 리스트</span>
+              <span className="hidden xs:inline sm:inline">암기 리스트</span>
+              <span className="xs:hidden sm:hidden">리스트</span>
             </button>
             <button
               onClick={() => setViewMode('grid')}
@@ -255,7 +256,7 @@ export const VocabView: React.FC<VocabViewProps> = ({
               title="예문 중심 카드 그리드"
             >
               <LayoutGrid className="w-4 h-4" />
-              <span>카드 뷰</span>
+              <span>카드</span>
             </button>
             <button
               onClick={() => {
@@ -270,7 +271,8 @@ export const VocabView: React.FC<VocabViewProps> = ({
               title="플래시카드 암기 테스트"
             >
               <Layers className="w-4 h-4" />
-              <span>플래시카드</span>
+              <span className="hidden xs:inline sm:inline">플래시카드</span>
+              <span className="xs:hidden sm:hidden">카드</span>
             </button>
           </div>
         </div>
@@ -441,8 +443,8 @@ export const VocabView: React.FC<VocabViewProps> = ({
         </div>
 
         {/* Search & Blind Masking Controls */}
-        <div className="flex flex-wrap items-center gap-2 flex-grow sm:flex-grow-0">
-          <div className="relative flex-grow sm:w-56 min-w-[140px]">
+        <div className="flex flex-wrap items-center gap-2 flex-grow sm:flex-grow-0 w-full sm:w-auto">
+          <div className="relative flex-grow sm:w-56 w-full min-w-0">
             <Search className="w-3.5 h-3.5 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
             <input
               type="text"

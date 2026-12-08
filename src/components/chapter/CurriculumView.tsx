@@ -110,37 +110,37 @@ export const CurriculumView: React.FC<CurriculumViewProps> = ({
             </p>
           </div>
 
-          {/* Plan Selector Buttons */}
-          <div className="flex items-center gap-1.5 bg-slate-800/80 p-1.5 rounded-2xl border border-slate-700 text-xs font-bold">
+          {/* Plan Selector Buttons (모바일에서는 가로 스크롤) */}
+          <div className="flex items-center gap-1.5 bg-slate-800/80 p-1.5 rounded-2xl border border-slate-700 text-xs font-bold w-full sm:w-auto overflow-x-auto">
             <button
               onClick={() => setActivePlanId('2weeks')}
-              className={`px-3 py-2 rounded-xl transition-all whitespace-nowrap ${
+              className={`px-3 py-2 rounded-xl transition-all whitespace-nowrap shrink-0 ${
                 activePlanId === '2weeks'
                   ? 'bg-rose-600 text-white shadow-md'
                   : 'text-slate-300 hover:text-white'
               }`}
             >
-              🔥 2주 스파르타
+              🔥 2주
             </button>
             <button
               onClick={() => setActivePlanId('4weeks')}
-              className={`px-3.5 py-2 rounded-xl transition-all whitespace-nowrap ${
+              className={`px-3.5 py-2 rounded-xl transition-all whitespace-nowrap shrink-0 ${
                 activePlanId === '4weeks'
                   ? 'bg-indigo-600 text-white shadow-md'
                   : 'text-slate-300 hover:text-white'
               }`}
             >
-              ✨ 4주 표준 (추천)
+              ✨ 4주 (추천)
             </button>
             <button
               onClick={() => setActivePlanId('8weeks')}
-              className={`px-3 py-2 rounded-xl transition-all whitespace-nowrap ${
+              className={`px-3 py-2 rounded-xl transition-all whitespace-nowrap shrink-0 ${
                 activePlanId === '8weeks'
                   ? 'bg-emerald-600 text-white shadow-md'
                   : 'text-slate-300 hover:text-white'
               }`}
             >
-              🌱 8주 기초탄탄
+              🌱 8주
             </button>
           </div>
         </div>

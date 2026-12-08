@@ -116,18 +116,18 @@ export const Header: React.FC<HeaderProps> = ({
           </button>
         </div>
 
-        {/* TTS Speed & Progress Control (모바일에서도 터치하기 편한 컴팩트 배치) */}
-        <div className="flex items-center gap-2 sm:gap-3">
+        {/* TTS Speed & Progress Control (모바일에서는 다크모드+진행률만, 속도는 숨김) */}
+        <div className="flex items-center gap-1.5 sm:gap-3">
           <button
             onClick={onToggleDark}
-            className="p-2 rounded-xl bg-slate-100/80 border border-slate-200/80 text-slate-500 hover:text-slate-800 transition-colors"
+            className="p-1.5 sm:p-2 rounded-xl bg-slate-100/80 border border-slate-200/80 text-slate-500 hover:text-slate-800 transition-colors shrink-0"
             title={isDark ? '라이트 모드로 전환' : '다크 모드로 전환'}
             aria-label={isDark ? '라이트 모드로 전환' : '다크 모드로 전환'}
           >
             {isDark ? <Sun className="w-3.5 h-3.5" /> : <Moon className="w-3.5 h-3.5" />}
           </button>
 
-          <div className="flex items-center gap-1 text-xs text-slate-600 bg-slate-100/80 border border-slate-200/80 px-2 py-1 rounded-xl">
+          <div className="hidden sm:flex items-center gap-1 text-xs text-slate-600 bg-slate-100/80 border border-slate-200/80 px-2 py-1 rounded-xl">
             <Volume2 className="w-3.5 h-3.5 text-indigo-600 shrink-0" />
             <div className="flex items-center">
               {[0.8, 1.0, 1.2].map((speed) => (
@@ -146,7 +146,7 @@ export const Header: React.FC<HeaderProps> = ({
             </div>
           </div>
 
-          <div className="flex items-center gap-1.5 bg-slate-100/70 border border-slate-200/60 px-2.5 py-1 rounded-xl">
+          <div className="flex items-center gap-1 bg-slate-100/70 border border-slate-200/60 px-2 py-1 rounded-xl shrink-0">
             <Sparkles className="w-3 h-3 text-emerald-500" />
             <span className="text-[11px] font-extrabold text-slate-700">
               {progressPercent}%
