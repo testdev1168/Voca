@@ -55,8 +55,15 @@ export const VocabView: React.FC<VocabViewProps> = ({
   const [filterStatus, setFilterStatus] = useState<'unmemorized' | 'memorized'>(() => loadSaved('vocab_filter_status', 'unmemorized'));
   const [searchQuery, setSearchQuery] = useState('');
 
-  // Day 분할 학습 (0이면 전체)
-  const [selectedDay, setSelectedDay] = useState<number>(1);
+  // Day 분할 학습 (0이면 전체) — localStorage에 저장해 전역 유지
+  const [selectedDay, setSelectedDay] = useState<number>(() => {
+    try {
+      const saved = localStorage.getItem('vocab_day');
+      return saved ? Number(JSON.parse(saved)) : 1;
+    } catch {
+      return 1;
+    }
+  });
   const dayPageSize = 30; // 하루 30개씩 분할
 
   // 가림판 모드: 'none' | 'meaning' (뜻 가리기) | 'word' (단어 가리기)

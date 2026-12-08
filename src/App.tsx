@@ -18,7 +18,20 @@ import { useStorage } from './hooks/useStorage';
 import { Headphones, Pause, Sparkles, ArrowLeft, ArrowRight } from 'lucide-react';
 
 export const App: React.FC = () => {
-  const [currentView, setCurrentView] = useState<'study' | 'bookmarks' | 'overview' | 'vocab' | 'curriculum'>('curriculum');
+  // 새로고침해도 마지막 화면 유지: 현재 탭을 localStorage에 저장
+  const [currentView, setCurrentView] = useState<'study' | 'bookmarks' | 'overview' | 'vocab' | 'curriculum'>(() => {
+    try {
+      const saved = localStorage.getItem('kang_view');
+      if (saved && ['study', 'bookmarks', 'overview', 'vocab', 'curriculum'].includes(saved)) {
+        return saved as 'study' | 'bookmarks' | 'overview' | 'vocab' | 'curriculum';
+      }
+    } catch { /* ignore */ }
+    return 'curriculum';
+  });
+  useEffect(() => {
+    try { localStorage.setItem('kang_view', currentView); } catch { /* ignore */ }
+  }, [currentView]);
+
   // 커리큘럼에서 '단어 Day N' 클릭 시 단어장 해당 Day로 바로 진입하기 위한 상태
   const [vocabDay, setVocabDay] = useState<number | null>(null);
 
@@ -39,9 +52,28 @@ export const App: React.FC = () => {
     isCompleted,
   } = useStorage();
 
-  // 마지막으로 학습하던 유닛에서 이어서 시작
-  const [selectedChapterId, setSelectedChapterId] = useState<string>(() => lastStudy?.chapterId ?? 'chapter-01');
-  const [selectedUnitId, setSelectedUnitId] = useState<string>(() => lastStudy?.unitId ?? 'unit-01');
+  // 마지막으로 학습하던 유닛에서 이어서 시작 (localStorage에 저장해 새로고침 후에도 유지)
+  const [selectedChapterId, setSelectedChapterId] = useState<string>(() => {
+    try {
+      return localStorage.getItem('kang_chapter') || lastStudy?.chapterId || 'chapter-01';
+    } catch {
+      return lastStudy?.chapterId ?? 'chapter-01';
+    }
+  });
+  const [selectedUnitId, setSelectedUnitId] = useState<string>(() => {
+    try {
+      return localStorage.getItem('kang_unit') || lastStudy?.unitId || 'unit-01';
+    } catch {
+      return lastStudy?.unitId ?? 'unit-01';
+    }
+  });
+
+  useEffect(() => {
+    try { localStorage.setItem('kang_chapter', selectedChapterId); } catch { /* ignore */ }
+  }, [selectedChapterId]);
+  useEffect(() => {
+    try { localStorage.setItem('kang_unit', selectedUnitId); } catch { /* ignore */ }
+  }, [selectedUnitId]);
 
   // 학습 뷰에 머무는 동안 현재 위치를 '마지막 학습 위치'로 기록
   useEffect(() => {
